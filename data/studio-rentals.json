@@ -1,0 +1,18 @@
+{
+  "intro": {
+    "heading": "rent our studio",
+    "body": "Life is made of moments, big and small. Sama's spacious, sun-lit studio is the perfect place for any and all of such events. The studio has soaring ceilings, expansive windows, generous natural light, and hardwood floors.\n\nThe studio is available for rental by the hour for group classes, workshops, corporate wellness events, private gatherings, and more. Please fill out the form below for availability.",
+    "image": "images/Studio Rentals/studio-rentals-main.jpg",
+    "imagePosition": "center"
+  },
+  "pricing": {
+    "heading": "rental prices",
+    "image": "images/Studio Rentals/IMG_9999.JPG",
+    "imagePosition": "center 55%",
+    "rates": [
+      { "amount": "$400", "unit": "/ hour", "detail": "space only" },
+      { "amount": "$650", "unit": "/ hour", "detail": "space with props + instructor support" }
+    ],
+    "note": "Up to 25 guests — fill out the form below for availability."
+  }
+}

@@ -15,6 +15,9 @@
 
   <!-- Netlify Identity — required for CMS login redirects -->
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" defer></script>
+  <!-- Markdown renderer for CMS-editable rich text (welcome blurb, amenities).
+       Vendored locally so core page content never depends on a third-party CDN. -->
+  <script src="js/marked.min.js?v=1" defer></script>
   <!-- DNS prefetch for external services -->
   <link rel="dns-prefetch" href="//assets.flodesk.com">
   <link rel="dns-prefetch" href="//widgets.mindbodyonline.com">
@@ -119,6 +122,51 @@
         text-align: center;
       }
     }
+
+    /* ---- Styles for CMS-rendered content (welcome blurb + amenities) ---- */
+    /* These match the original hardcoded inline styles so the markdown the CMS
+       renders looks identical to before. */
+    #home-welcome-body p {
+      font-size: 1rem;
+      color: var(--color-text-secondary);
+      line-height: 1.8;
+      margin-bottom: var(--space-md);
+    }
+    /* First line ("Sama has expanded…") is a bold-only paragraph */
+    #home-welcome-body p strong { font-weight: 700; }
+    #home-welcome-body a {
+      color: var(--color-primary);
+      text-decoration: underline;
+    }
+    #home-welcome-body ul {
+      margin: 0 0 var(--space-md) 0;
+      padding-left: 1.5em;
+      list-style: disc;
+      font-size: 1rem;
+      color: var(--color-text-secondary);
+      line-height: 1.8;
+    }
+    #home-welcome-body em { font-style: italic; }
+    /* Extra breathing room before the Purchase/Book buttons, as before */
+    #home-welcome-body > :last-child { margin-bottom: var(--space-xl); }
+
+    .home-amenity-li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6em;
+      padding: 8px 0;
+      border-bottom: var(--border-width) solid var(--border-color);
+      font-size: var(--font-size-base);
+      color: var(--color-text-primary);
+      line-height: 1.5;
+    }
+    .home-amenity-li:last-child { border-bottom: none; }
+    .home-amenity-li .home-amenity-check {
+      color: var(--color-primary);
+      flex-shrink: 0;
+      font-weight: 700;
+    }
+    .home-amenity-li em { font-style: italic; }
   </style>
   <script type="application/ld+json">
   {
@@ -230,7 +278,7 @@
   <!-- Hero Section -->
   <section class="hero">
     <div class="hero__banner">
-      <span class="hero__banner-lead">we&rsquo;ve moved! &mdash; sama&rsquo;s new home is 215 elm street, new canaan.</span>
+      <span class="hero__banner-lead" id="home-banner">we&rsquo;ve moved! &mdash; sama&rsquo;s new home is 215 elm street, new canaan.</span>
     </div>
     <video class="hero__video" autoplay muted loop playsinline poster="images/Landing%20Page/Landing_Image1.webp">
       <source src="images/Landing%20Page/LandingPage_HeroVid.mp4" type="video/mp4">
@@ -243,7 +291,8 @@
       <!-- Top: blurb left, image right -->
       <div class="grid grid--2col home-welcome-grid" style="gap: var(--space-3xl); align-items: stretch; margin-bottom: 30px;">
         <div>
-          <h2 class="section-title section-title--left" style="margin-bottom: var(--space-xl); font-size: clamp(1.35rem, 4.5vw, 2.25rem); white-space: nowrap;"><span style="background: #e8e2d9; padding: 2px 10px 4px;">welcome to sama yoga center</span></h2>
+          <h2 class="section-title section-title--left" style="margin-bottom: var(--space-xl); font-size: clamp(1.35rem, 4.5vw, 2.25rem); white-space: nowrap;"><span style="background: #e8e2d9; padding: 2px 10px 4px;" id="home-welcome-heading">welcome to sama yoga center</span></h2>
+          <div id="home-welcome-body">
           <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.8; margin-bottom: var(--space-md); font-weight: 700;">Sama has expanded and moved to 215 Elm Street!</p>
           <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.8; margin-bottom: var(--space-md);">
             Sama is the award-winning, Yoga Alliance&ndash;accredited studio and training academy, named 2026 Best Yoga Studio by Darien/New Canaan Lifestyle Magazine. Our signature Sama Method is a nervous-system-based approach that builds strength, recovery and calm at a sustainable pace.
@@ -262,13 +311,14 @@
           <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.8; margin-bottom: var(--space-xl);">
             Join Sama for its Grand Opening and Chamber Ribbon Cutting on <strong>Sunday, November 22 at 3pm</strong>, with the ribbon cutting at 4pm.
           </p>
+          </div>
           <div style="display: flex; gap: var(--space-md);">
             <a href="pricing.html" class="btn btn--primary">Purchase Classes</a>
             <a href="schedule.html" class="btn btn--outline">Book Classes</a>
           </div>
         </div>
         <div style="position: relative; overflow: hidden;">
-          <img loading="eager" src="images/Landing%20Page/Landing_Image1.webp" alt="Sama Center" class="home-welcome-img" width="1280" height="853" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+          <img loading="eager" src="images/Landing%20Page/Landing_Image1.webp" alt="Sama Center" class="home-welcome-img" id="home-welcome-img" width="1280" height="853" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
         </div>
       </div>
       <!-- Bottom: location left, amenities right — aligned under their respective columns -->
@@ -276,17 +326,18 @@
         <!-- Our Location card -->
         <div class="home-card-location" style="background: var(--color-beige); padding: var(--space-xl); display: flex; flex-direction: column;">
           <div>
-            <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-lg);">Our Location</h2>
-            <p style="font-size: var(--font-size-base); color: var(--color-text-secondary); line-height: var(--line-height-relaxed); margin-bottom: var(--space-xl);">
+            <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-lg);" id="home-location-heading">Our Location</h2>
+            <p style="font-size: var(--font-size-base); color: var(--color-text-secondary); line-height: var(--line-height-relaxed); margin-bottom: var(--space-xl);" id="home-location-blurb">
               Our studio resides in the heart of New Canaan - fifteen minutes from Norwalk, Stamford, and Darien. We are a two minute walk from the train station. Come visit us!
             </p>
-            <a href="https://maps.google.com/?q=215+Elm+Street,+New+Canaan,+CT+06840" target="_blank" class="btn btn--primary" style="display: inline-block;">
+            <a href="https://maps.google.com/?q=215+Elm+Street,+New+Canaan,+CT+06840" target="_blank" class="btn btn--primary" style="display: inline-block;" id="home-location-directions">
               GET DIRECTIONS
             </a>
           </div>
           <!-- Google Maps Embed API: free, no billing account required (unlike the
                JavaScript API), and officially framable. Uses the existing public key. -->
           <iframe
+            id="home-location-map"
             title="Map to Sama Yoga Center, New Canaan, CT"
             src="https://www.google.com/maps/embed/v1/place?key=AIzaSyCbKPmKu95NqNMXw_gv9lDxJ31SVkAmJkA&q=215+Elm+Street,New+Canaan,CT&zoom=15"
             style="width: 100%; flex: 1; min-height: 220px; margin-top: var(--space-xl); border: 0; border-radius: var(--radius-md);"
@@ -296,8 +347,8 @@
         </div>
         <!-- Our Amenities card -->
         <div class="home-card-amenities" style="background: var(--color-beige); padding: var(--space-xl); display: flex; flex-direction: column;">
-          <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-md);">Our Amenities</h2>
-          <ul style="list-style: none; padding: 0; margin: 0; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-md);" id="home-amenities-heading">Our Amenities</h2>
+          <ul id="home-amenities-list" style="list-style: none; padding: 0; margin: 0; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
             <li style="display: flex; align-items: flex-start; gap: 0.6em; padding: 8px 0; border-bottom: var(--border-width) solid var(--border-color); font-size: var(--font-size-base); color: var(--color-text-primary); line-height: 1.5;"><span style="color: var(--color-primary); flex-shrink: 0; font-weight: 700;">&#10003;</span><span><strong>Three dedicated spaces</strong>: a yoga studio, a Reformer Pilates room, and a private/restore session room</span></li>
             <li style="display: flex; align-items: flex-start; gap: 0.6em; padding: 8px 0; border-bottom: var(--border-width) solid var(--border-color); font-size: var(--font-size-base); color: var(--color-text-primary); line-height: 1.5;"><span style="color: var(--color-primary); flex-shrink: 0; font-weight: 700;">&#10003;</span><span><strong>Reformer Pilates</strong>: premium equipment <em style="font-style: italic;">(opening January)</em></span></li>
             <li style="display: flex; align-items: flex-start; gap: 0.6em; padding: 8px 0; border-bottom: var(--border-width) solid var(--border-color); font-size: var(--font-size-base); color: var(--color-text-primary); line-height: 1.5;"><span style="color: var(--color-primary); flex-shrink: 0; font-weight: 700;">&#10003;</span><span><strong>Infrared</strong> <em style="font-style: italic;">(coming December)</em></span></li>
@@ -320,12 +371,12 @@
         <!-- Left: Blurb + Image3 -->
         <div style="display: flex; flex-direction: column; gap: var(--space-3xl);">
           <div style="background: white; padding: var(--space-xl);">
-            <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-lg);">new to yoga?</h2>
-            <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.8; margin-bottom: var(--space-xl);">
+            <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-lg);" id="home-newyoga-heading">new to yoga?</h2>
+            <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.8; margin-bottom: var(--space-xl);" id="home-newyoga-body">
               You belong here. No flexibility or experience necessary. Our Yin flow is a great place to start. Remember, the true advanced practitioner cherishes a beginner's mindset.
             </p>
             <div style="display: flex; align-items: center; gap: var(--space-md);">
-              <span style="font-size: 1rem; font-weight: 600; color: var(--color-text-primary);">Still have questions?</span>
+              <span style="font-size: 1rem; font-weight: 600; color: var(--color-text-primary);" id="home-newyoga-label">Still have questions?</span>
               <a href="contact.html" class="btn btn--primary">Contact Us</a>
             </div>
           </div>
@@ -334,27 +385,28 @@
 
         <!-- Right: FAQs -->
         <div style="background: white; padding: var(--space-2xl);">
-          <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-lg);">FAQs</h2>
-          <!-- FAQ content coming soon -->
-          <div style="border-bottom: 1px solid rgba(0,0,0,0.08); padding: var(--space-md) 0;">
+          <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-lg);" id="home-faqs-heading">FAQs</h2>
+          <div id="home-faqs-list">
+          <div class="home-faq-item" style="border-bottom: 1px solid rgba(0,0,0,0.08); padding: var(--space-md) 0;">
             <h4 style="font-size: 1rem; font-weight: 600; margin-bottom: var(--space-xs);">Do I need to be flexible?</h4>
             <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.6;">Not at all! Yoga helps you build flexibility over time. Come as you are.</p>
           </div>
-          <div style="border-bottom: 1px solid rgba(0,0,0,0.08); padding: var(--space-md) 0;">
+          <div class="home-faq-item" style="border-bottom: 1px solid rgba(0,0,0,0.08); padding: var(--space-md) 0;">
             <h4 style="font-size: 1rem; font-weight: 600; margin-bottom: var(--space-xs);">What should I bring?</h4>
             <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.6;">Bring yourself and wear comfortable clothing. We provide mats, blocks, bolsters, and blankets.</p>
           </div>
-          <div style="border-bottom: 1px solid rgba(0,0,0,0.08); padding: var(--space-md) 0;">
+          <div class="home-faq-item" style="border-bottom: 1px solid rgba(0,0,0,0.08); padding: var(--space-md) 0;">
             <h4 style="font-size: 1rem; font-weight: 600; margin-bottom: var(--space-xs);">Which class is right for me?</h4>
             <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.6;">Beginners are welcome in all of our classes. You may wish to begin with yin flow or open level. Our teachers offer modifications for all levels.</p>
           </div>
-          <div style="border-bottom: 1px solid rgba(0,0,0,0.08); padding: var(--space-md) 0;">
+          <div class="home-faq-item" style="border-bottom: 1px solid rgba(0,0,0,0.08); padding: var(--space-md) 0;">
             <h4 style="font-size: 1rem; font-weight: 600; margin-bottom: var(--space-xs);">Do I need to sign up in advance?</h4>
             <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.6;">Reserve your spot in advance to ensure a spot in class. Walk-ins are also welcome when space is available.</p>
           </div>
-          <div style="padding: var(--space-md) 0;">
+          <div class="home-faq-item" style="padding: var(--space-md) 0;">
             <h4 style="font-size: 1rem; font-weight: 600; margin-bottom: var(--space-xs);">When should I arrive?</h4>
             <p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.6;">The studio opens 15 minutes early to allow you time to put your phone down, clear your mind, and relax before class begins.</p>
+          </div>
           </div>
         </div>
       </div>
@@ -476,6 +528,119 @@
         }
       });
     }
+  </script>
+  <!-- Homepage content hydration from data/home.json (CMS-editable).
+       The hardcoded HTML above is the fallback: if this fetch fails the page
+       still reads correctly, so nothing is lost offline or on a bad deploy. -->
+  <script>
+    (function () {
+      function md(text) {
+        if (text == null) return '';
+        if (typeof marked !== 'undefined') return marked.parse(String(text));
+        // Fallback: minimal paragraphs if the markdown library didn't load.
+        return String(text).split(/\n\n+/).map(function (p) { return '<p>' + p + '</p>'; }).join('');
+      }
+      function mdInline(text) {
+        if (text == null) return '';
+        if (typeof marked !== 'undefined' && marked.parseInline) return marked.parseInline(String(text));
+        return String(text);
+      }
+      function setText(id, value) {
+        if (value == null) return;
+        var el = document.getElementById(id);
+        if (el) el.textContent = value;
+      }
+      // The markdown library loads with defer; a fast local JSON fetch can resolve
+      // first, so wait (briefly) for it before rendering, then fall back to plain.
+      function markedReady() { return typeof marked !== 'undefined' && !!marked.parse; }
+      function waitForMarked() {
+        return new Promise(function (resolve) {
+          if (markedReady()) return resolve();
+          var tries = 0;
+          var iv = setInterval(function () {
+            if (markedReady() || ++tries > 60) { clearInterval(iv); resolve(); }
+          }, 25);
+        });
+      }
+
+      Promise.all([
+        fetch('data/home.json?v=' + Date.now()).then(function (r) { return r.json(); }),
+        waitForMarked()
+      ])
+        .then(function (results) {
+          var data = results[0];
+          if (!data) return;
+
+          // Banner
+          setText('home-banner', data.banner);
+
+          // Welcome blurb
+          if (data.welcome) {
+            setText('home-welcome-heading', data.welcome.heading);
+            if (data.welcome.body != null) {
+              var wb = document.getElementById('home-welcome-body');
+              if (wb) wb.innerHTML = md(data.welcome.body);
+            }
+            if (data.welcome.image) {
+              var wi = document.getElementById('home-welcome-img');
+              if (wi) wi.src = data.welcome.image;
+            }
+          }
+
+          // Location card — one address field drives the button link and the map
+          if (data.location) {
+            setText('home-location-heading', data.location.heading);
+            setText('home-location-blurb', data.location.blurb);
+            if (data.location.address) {
+              var addr = data.location.address;
+              var dir = document.getElementById('home-location-directions');
+              if (dir) dir.href = 'https://maps.google.com/?q=' + encodeURIComponent(addr);
+              var map = document.getElementById('home-location-map');
+              if (map) {
+                map.src = 'https://www.google.com/maps/embed/v1/place?key=AIzaSyCbKPmKu95NqNMXw_gv9lDxJ31SVkAmJkA&q=' +
+                  encodeURIComponent(addr) + '&zoom=15';
+              }
+            }
+          }
+
+          // Amenities
+          if (data.amenities) {
+            setText('home-amenities-heading', data.amenities.heading);
+            var list = document.getElementById('home-amenities-list');
+            if (list && Array.isArray(data.amenities.items)) {
+              list.innerHTML = data.amenities.items.map(function (item) {
+                return '<li class="home-amenity-li">' +
+                  '<span class="home-amenity-check">&#10003;</span>' +
+                  '<span>' + mdInline(item) + '</span>' +
+                '</li>';
+              }).join('');
+            }
+          }
+
+          // New to Yoga
+          if (data.newToYoga) {
+            setText('home-newyoga-heading', data.newToYoga.heading);
+            setText('home-newyoga-body', data.newToYoga.body);
+            setText('home-newyoga-label', data.newToYoga.questionsLabel);
+          }
+
+          // FAQs
+          if (Array.isArray(data.faqs)) {
+            var faqList = document.getElementById('home-faqs-list');
+            if (faqList) {
+              faqList.innerHTML = data.faqs.map(function (f, i) {
+                var last = i === data.faqs.length - 1;
+                var style = last ? 'padding: var(--space-md) 0;' : 'border-bottom: 1px solid rgba(0,0,0,0.08); padding: var(--space-md) 0;';
+                return '<div class="home-faq-item" style="' + style + '">' +
+                  '<h4 style="font-size: 1rem; font-weight: 600; margin-bottom: var(--space-xs);">' + (f.question || '') + '</h4>' +
+                  '<p style="font-size: 1rem; color: var(--color-text-secondary); line-height: 1.6;">' + (f.answer || '') + '</p>' +
+                '</div>';
+              }).join('');
+            }
+          }
+        })
+        .catch(function (err) { console.error('home.json failed to load', err); });
+    })();
   </script>
   <!-- Messenger[ai] chat widget -->
   <script>(function(t,i,o,n,w,a,e){t["bowtieDataToken"]=w;t[w]=t[w]||function(){(t[w].i=t[w].i||[]).push(arguments)};t[w].o=1*new Date;a=i.createElement(o);e=i.getElementsByTagName(o)[0];a.async=1;a.src=n;e.parentNode.insertBefore(a,e)})(window,document,"script","https://s3.amazonaws.com/bowtie.ai/bowtieJS/bowtie_widget.js","sama_yoga_center");</script>

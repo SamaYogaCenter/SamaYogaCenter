@@ -8,6 +8,105 @@ media_folder: "images/uploads"
 public_folder: "/images/uploads"
 
 collections:
+  - name: "home"
+    label: "Home Page"
+    files:
+      - name: "home"
+        label: "Home Page"
+        file: "data/home.json"
+        fields:
+          - { label: "Top Banner", name: "banner", widget: "string", hint: "The beige announcement bar across the top of the home page — e.g. we've moved! — sama's new home is 215 elm street, new canaan." }
+          - name: "welcome"
+            label: "Welcome Section"
+            widget: "object"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string", hint: "The highlighted heading — e.g. welcome to sama yoga center (shown in lowercase). Keep it short so it fits on one line." }
+              - { label: "Body", name: "body", widget: "markdown", hint: "The welcome paragraphs. Use **double asterisks** for bold, bullet lists for the 'Sama is adding' items, and [link text](page.html) for links (e.g. [classes](schedule.html))." }
+              - { label: "Photo", name: "image", widget: "image", hint: "The large photo to the right of the welcome text." }
+          - name: "location"
+            label: "Our Location Card"
+            widget: "object"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Blurb", name: "blurb", widget: "text", hint: "Short paragraph above the Get Directions button." }
+              - { label: "Address", name: "address", widget: "string", hint: "The studio address — e.g. 215 Elm Street, New Canaan, CT 06840. This drives BOTH the Get Directions button and the map, so just update it here." }
+          - name: "amenities"
+            label: "Our Amenities Card"
+            widget: "object"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - name: "items"
+                label: "Amenities"
+                label_singular: "Amenity"
+                widget: "list"
+                hint: "One bullet per amenity. Use **double asterisks** to bold the lead (e.g. **Infrared** (coming December)) and *single asterisks* for italics. Drag to reorder."
+                field: { label: "Amenity", name: "item", widget: "string" }
+          - name: "newToYoga"
+            label: "New to Yoga Section"
+            widget: "object"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Body", name: "body", widget: "text" }
+              - { label: "Questions Label", name: "questionsLabel", widget: "string", hint: "The small line next to the Contact Us button — e.g. Still have questions?" }
+          - name: "faqs"
+            label: "FAQs"
+            label_singular: "FAQ"
+            widget: "list"
+            summary: "{{fields.question}}"
+            hint: "Drag to reorder. Add or remove FAQ items as needed."
+            fields:
+              - { label: "Question", name: "question", widget: "string" }
+              - { label: "Answer", name: "answer", widget: "text" }
+
+  - name: "contact"
+    label: "Contact Page"
+    files:
+      - name: "contact"
+        label: "Contact Page"
+        file: "data/contact.json"
+        fields:
+          - { label: "Page Heading", name: "heading", widget: "string", hint: "The centered heading at the top — e.g. contact us (shown in lowercase)." }
+          - { label: "Form Heading", name: "formTitle", widget: "string", hint: "Heading above the message form — e.g. send us a message." }
+          - { label: "Contact Info Heading", name: "infoTitle", widget: "string", hint: "Heading above the contact details — e.g. contact info." }
+          - { label: "Email", name: "email", widget: "string", hint: "Studio email — shown and used for the mailto link, e.g. info@sama-center.com" }
+          - { label: "Phone", name: "phone", widget: "string", hint: "Phone number as shown, e.g. 203.594.7077 — the click-to-call link is built from the digits automatically." }
+          - { label: "Address", name: "address", widget: "string", hint: "Studio address — shown and used for the Google Maps link, e.g. 215 Elm Street, New Canaan, CT 06840" }
+          - { label: "Parking / Directions Note", name: "parkingNote", widget: "text", hint: "The note under the address about parking and directions." }
+
+  - name: "studio-rentals"
+    label: "Studio Rentals Page"
+    files:
+      - name: "studio-rentals"
+        label: "Studio Rentals Page"
+        file: "data/studio-rentals.json"
+        fields:
+          - name: "intro"
+            label: "Intro Block (text + photo)"
+            widget: "object"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string", hint: "e.g. rent our studio (shown in lowercase)." }
+              - { label: "Body", name: "body", widget: "text", hint: "The intro paragraphs. Leave a blank line between paragraphs." }
+              - { label: "Photo", name: "image", widget: "image", hint: "The photo shown to the right of the intro text." }
+              - { label: "Photo focus point", name: "imagePosition", widget: "string", required: false, default: "center", hint: "Which part of the photo shows — e.g. center · center top · center 30%" }
+          - name: "pricing"
+            label: "Pricing Block (photo + prices)"
+            widget: "object"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string", hint: "e.g. rental prices (shown in lowercase)." }
+              - { label: "Photo", name: "image", widget: "image", hint: "The photo shown to the left of the prices." }
+              - { label: "Photo focus point", name: "imagePosition", widget: "string", required: false, default: "center 55%", hint: "Which part of the photo shows — e.g. center · center 55% · center bottom" }
+              - name: "rates"
+                label: "Rates"
+                label_singular: "Rate"
+                widget: "list"
+                summary: "{{fields.amount}} {{fields.unit}} — {{fields.detail}}"
+                hint: "Add one row per rate. Drag to reorder."
+                fields:
+                  - { label: "Amount", name: "amount", widget: "string", hint: "e.g. $400" }
+                  - { label: "Unit", name: "unit", widget: "string", required: false, default: "/ hour", hint: "Shown smaller next to the amount — e.g. / hour" }
+                  - { label: "Description", name: "detail", widget: "string", hint: "e.g. space only  ·  space with props + instructor support" }
+              - { label: "Note", name: "note", widget: "string", required: false, hint: "Line under the rates — e.g. Up to 25 guests — fill out the form below for availability." }
+
   - name: "events"
     label: "Upcoming Events"
     files:

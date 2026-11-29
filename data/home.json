@@ -1,0 +1,54 @@
+{
+  "banner": "we've moved! — sama's new home is 215 elm street, new canaan.",
+  "welcome": {
+    "heading": "welcome to sama yoga center",
+    "body": "**Sama has expanded and moved to 215 Elm Street!**\n\nSama is the award-winning, Yoga Alliance–accredited studio and training academy, named 2026 Best Yoga Studio by Darien/New Canaan Lifestyle Magazine. Our signature Sama Method is a nervous-system-based approach that builds strength, recovery and calm at a sustainable pace.\n\nOur new home sits up among the treetops and is surrounded by windows and natural light. It's a calm, uplifting space to move, breathe and connect with a community that feels like home.\n\nAlongside the [classes](schedule.html), [private lessons](private-sessions.html), [workshops](events.html), [retreats](events.html) and [trainings](teacher-training.html) you already love, Sama is adding:\n\n- **Infrared:** arriving mid-December\n- **Reformer Pilates:** launching January 2027\n- **New teachers, community events and partnerships**\n\nJoin Sama for its Grand Opening and Chamber Ribbon Cutting on **Sunday, November 22 at 3pm**, with the ribbon cutting at 4pm.",
+    "image": "images/Landing Page/Landing_Image1.webp"
+  },
+  "location": {
+    "heading": "Our Location",
+    "blurb": "Our studio resides in the heart of New Canaan - fifteen minutes from Norwalk, Stamford, and Darien. We are a two minute walk from the train station. Come visit us!",
+    "address": "215 Elm Street, New Canaan, CT 06840"
+  },
+  "amenities": {
+    "heading": "Our Amenities",
+    "items": [
+      "**Three dedicated spaces**: a yoga studio, a Reformer Pilates room, and a private/restore session room",
+      "**Reformer Pilates**: premium equipment *(opening January)*",
+      "**Infrared** *(coming December)*",
+      "**Living moss walls** that bring calm and natural texture to the space",
+      "**Changing room**",
+      "**Premium mat service**: no need to bring your own",
+      "**Filtered water station**: refill and rehydrate",
+      "**Retail wall** with studio apparel and essentials",
+      "**Free parking**: our dedicated spaces, the shared Stadium Capital spaces, the top of the lumberyard lot, or any municipal lot just a 2-minute walk away"
+    ]
+  },
+  "newToYoga": {
+    "heading": "new to yoga?",
+    "body": "You belong here. No flexibility or experience necessary. Our Yin flow is a great place to start. Remember, the true advanced practitioner cherishes a beginner's mindset.",
+    "questionsLabel": "Still have questions?"
+  },
+  "faqs": [
+    {
+      "question": "Do I need to be flexible?",
+      "answer": "Not at all! Yoga helps you build flexibility over time. Come as you are."
+    },
+    {
+      "question": "What should I bring?",
+      "answer": "Bring yourself and wear comfortable clothing. We provide mats, blocks, bolsters, and blankets."
+    },
+    {
+      "question": "Which class is right for me?",
+      "answer": "Beginners are welcome in all of our classes. You may wish to begin with yin flow or open level. Our teachers offer modifications for all levels."
+    },
+    {
+      "question": "Do I need to sign up in advance?",
+      "answer": "Reserve your spot in advance to ensure a spot in class. Walk-ins are also welcome when space is available."
+    },
+    {
+      "question": "When should I arrive?",
+      "answer": "The studio opens 15 minutes early to allow you time to put your phone down, clear your mind, and relax before class begins."
+    }
+  ]
+}

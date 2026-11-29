@@ -1986,11 +1986,40 @@
         '</div>';
       }
 
+      // Turn an event into a sortable timestamp. The visible "date" field is the
+      // source of truth — it's what Rebekah edits and sees — so updating it alone
+      // re-orders and re-hides the event here, exactly as on the events page.
+      // dateISO is only a fallback for a display date we can't parse.
+      function eventTime(e) {
+        if (e && e.date) {
+          var cleaned = String(e.date)
+            .replace(/^[A-Za-z]+,\s*/, '')             // drop leading weekday
+            .replace(/(\d+)(st|nd|rd|th)\b/gi, '$1');  // drop ordinal suffix
+          var d = new Date(cleaned);
+          if (!isNaN(d)) return d.getTime();
+        }
+        if (e && e.dateISO) {
+          var iso = new Date(e.dateISO + 'T00:00:00');
+          if (!isNaN(iso)) return iso.getTime();
+        }
+        return Infinity; // undated / unparseable -> never auto-hidden
+      }
+
       async function renderTTAdditional() {
         try {
-          var res = await fetch('/data/events.json');
+          var res = await fetch('data/events.json?v=' + Date.now());
           var data = await res.json();
-          var ttEvents = data.events.filter(function (e) { return e.showOnTrainingPage; });
+          // Pull every training-flagged event, then drop hidden ones and any whose
+          // date has passed, and order chronologically — all driven by the visible
+          // date, so a training disappears on its own once it has occurred and a
+          // rescheduled one re-sorts automatically.
+          var today = new Date(); today.setHours(0, 0, 0, 0);
+          var todayTime = today.getTime();
+          var ttEvents = data.events.filter(function (e) {
+            if (!e.showOnTrainingPage || e.hidden) return false;
+            var t = eventTime(e);
+            return t === Infinity || t >= todayTime;
+          }).sort(function (a, b) { return eventTime(a) - eventTime(b); });
 
           var container = document.getElementById('tt-additional-education');
           if (!container) return;
@@ -2016,6 +2045,11 @@
             }
           }
           container.innerHTML = htmlParts.join('');
+
+          // No upcoming training-flagged events -> collapse the whole section so
+          // there's no empty band (just padding) sitting before the CTA.
+          var section = container.closest('.tt-ce-section');
+          if (section) section.style.display = htmlParts.length ? '' : 'none';
         } catch (err) {
           console.error('Could not load additional education events:', err);
         }

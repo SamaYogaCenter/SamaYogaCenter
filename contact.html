@@ -262,7 +262,7 @@
   <!-- Banner -->
   <section style="background: var(--color-beige); padding: var(--space-lg) 0;">
     <div class="container">
-      <h2 class="section-title" style="margin-bottom: 0; text-align: center;">contact us</h2>
+      <h2 class="section-title" style="margin-bottom: 0; text-align: center;" id="contact-heading">contact us</h2>
     </div>
   </section>
 
@@ -272,7 +272,7 @@
 
       <!-- Left: Contact Form -->
       <div>
-        <h3 class="contact-form__title">send us a message</h3>
+        <h3 class="contact-form__title" id="contact-form-title">send us a message</h3>
         <form id="contactForm" class="contact-form" name="contact" netlify data-netlify="true">
           <input type="hidden" name="form-name" value="contact">
           <div class="contact-form__row">
@@ -303,21 +303,21 @@
 
       <!-- Right: Contact Info -->
       <div style="border-left: 1px solid rgba(0,0,0,0.12); padding-left: var(--space-4xl);">
-        <h3 class="contact-form__title">contact info</h3>
+        <h3 class="contact-form__title" id="contact-info-title">contact info</h3>
         <div class="contact-info">
         <div class="contact-info__detail contact-info__detail--icon">
           <svg class="contact-info__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
-          <a href="mailto:info@samayogacenter.com">info@samayogacenter.com</a>
+          <a href="mailto:info@samayogacenter.com" id="contact-email">info@samayogacenter.com</a>
         </div>
         <div class="contact-info__detail contact-info__detail--icon">
           <svg class="contact-info__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
-          <a href="tel:2035947077">203.594.7077</a>
+          <a href="tel:2035947077" id="contact-phone">203.594.7077</a>
         </div>
         <div class="contact-info__detail contact-info__detail--icon contact-info__detail--icon-top">
           <svg class="contact-info__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
           <div>
-            <a href="https://maps.google.com/?q=215+Elm+Street,+New+Canaan,+CT+06840" target="_blank" style="color: var(--color-text-secondary); text-decoration: none;">215 Elm Street, New Canaan, CT 06840</a>
-            <p class="contact-info__directions" style="margin-top: var(--space-xs);">Free parking in our dedicated spaces, the shared Stadium Capital spaces, the top of the lumberyard lot, or any municipal lot just a 2-minute walk away.</p>
+            <a href="https://maps.google.com/?q=215+Elm+Street,+New+Canaan,+CT+06840" target="_blank" style="color: var(--color-text-secondary); text-decoration: none;" id="contact-address">215 Elm Street, New Canaan, CT 06840</a>
+            <p class="contact-info__directions" style="margin-top: var(--space-xs);" id="contact-parking">Free parking in our dedicated spaces, the shared Stadium Capital spaces, the top of the lumberyard lot, or any municipal lot just a 2-minute walk away.</p>
           </div>
         </div>
         </div>
@@ -439,6 +439,40 @@
         alert('Something went wrong. Please try again or email us directly.');
       }
     });
+  </script>
+  <!-- Contact details hydration from data/contact.json (CMS-editable). The
+       hardcoded HTML above is the fallback if this fetch fails. -->
+  <script>
+    (function () {
+      function setText(id, value) {
+        if (value == null) return;
+        var el = document.getElementById(id);
+        if (el) el.textContent = value;
+      }
+      fetch('data/contact.json?v=' + Date.now())
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (!data) return;
+          setText('contact-heading', data.heading);
+          setText('contact-form-title', data.formTitle);
+          setText('contact-info-title', data.infoTitle);
+
+          if (data.email) {
+            var em = document.getElementById('contact-email');
+            if (em) { em.textContent = data.email; em.href = 'mailto:' + data.email; }
+          }
+          if (data.phone) {
+            var ph = document.getElementById('contact-phone');
+            if (ph) { ph.textContent = data.phone; ph.href = 'tel:' + String(data.phone).replace(/[^0-9+]/g, ''); }
+          }
+          if (data.address) {
+            var ad = document.getElementById('contact-address');
+            if (ad) { ad.textContent = data.address; ad.href = 'https://maps.google.com/?q=' + encodeURIComponent(data.address); }
+          }
+          setText('contact-parking', data.parkingNote);
+        })
+        .catch(function (err) { console.error('contact.json failed to load', err); });
+    })();
   </script>
   <!-- Messenger[ai] chat widget -->
   <script>(function(t,i,o,n,w,a,e){t["bowtieDataToken"]=w;t[w]=t[w]||function(){(t[w].i=t[w].i||[]).push(arguments)};t[w].o=1*new Date;a=i.createElement(o);e=i.getElementsByTagName(o)[0];a.async=1;a.src=n;e.parentNode.insertBefore(a,e)})(window,document,"script","https://s3.amazonaws.com/bowtie.ai/bowtieJS/bowtie_widget.js","sama_yoga_center");</script>

@@ -294,21 +294,23 @@
     <div class="sr-block" style="--band-h: 340px;">
       <div class="sr-band__text">
         <div class="sr-blurb">
-          <h2 class="section-title section-title--left">rent our studio</h2>
+          <h2 class="section-title section-title--left" id="sr-intro-heading">rent our studio</h2>
+          <div id="sr-intro-body">
           <p>Life is made of moments, big and small. Sama's spacious, sun-lit studio is the perfect place for any and all of such events. The studio has soaring ceilings, expansive windows, generous natural light, and hardwood floors.</p>
           <p>The studio is available for rental by the hour for group classes, workshops, corporate wellness events, private gatherings, and more. Please fill out the form below for availability.</p>
+          </div>
         </div>
       </div>
-      <img loading="eager" src="images/Studio%20Rentals/studio-rentals-main.jpg" alt="Sama Center studio interior with mats and natural light" style="object-position: center;">
+      <img loading="eager" id="sr-intro-img" src="images/Studio%20Rentals/studio-rentals-main.jpg" alt="Sama Center studio interior with mats and natural light" style="object-position: center;">
     </div>
 
     <!-- Block 2: image left, pricing right (beige band) -->
     <div class="sr-block" style="--band-h: 360px;">
-      <img loading="lazy" src="images/Studio%20Rentals/IMG_9999.JPG" alt="Sama Center studio mats and moss wall" style="object-position: center 55%;">
+      <img loading="lazy" id="sr-pricing-img" src="images/Studio%20Rentals/IMG_9999.JPG" alt="Sama Center studio mats and moss wall" style="object-position: center 55%;">
       <div class="sr-band__text">
         <div class="sr-pricing">
-          <h2 class="section-title section-title--left">rental prices</h2>
-          <div style="display: flex; flex-direction: column; gap: var(--space-md); margin-bottom: var(--space-xl);">
+          <h2 class="section-title section-title--left" id="sr-pricing-heading">rental prices</h2>
+          <div id="sr-rates" style="display: flex; flex-direction: column; gap: var(--space-md); margin-bottom: var(--space-xl);">
             <div>
               <div class="sr-rate" style="margin-bottom: var(--space-xs);">$400 <span>/ hour</span></div>
               <p style="color: var(--color-text-secondary); margin: 0; padding-left: var(--space-md); border-left: 2px solid var(--color-primary);">space only</p>
@@ -318,7 +320,7 @@
               <p style="color: var(--color-text-secondary); margin: 0; padding-left: var(--space-md); border-left: 2px solid var(--color-primary);">space with props + instructor support</p>
             </div>
           </div>
-          <p style="color: var(--color-text-secondary); white-space: nowrap;">Up to 25 guests — fill out the form below for availability.</p>
+          <p style="color: var(--color-text-secondary); white-space: nowrap;" id="sr-pricing-note">Up to 25 guests — fill out the form below for availability.</p>
         </div>
       </div>
     </div>
@@ -477,6 +479,62 @@
         alert('Something went wrong. Please try again or contact us directly.');
       }
     });
+  </script>
+  <!-- Studio Rentals content hydration from data/studio-rentals.json
+       (CMS-editable). The hardcoded HTML above is the fallback. -->
+  <script>
+    (function () {
+      function setText(id, value) {
+        if (value == null) return;
+        var el = document.getElementById(id);
+        if (el) el.textContent = value;
+      }
+      function setImg(id, src, pos) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        if (src) el.src = src;
+        if (pos) el.style.objectPosition = pos;
+      }
+      function paragraphs(text) {
+        return String(text == null ? '' : text)
+          .split(/\n\n+/)
+          .map(function (p) { return '<p>' + p.replace(/\n/g, '<br>') + '</p>'; })
+          .join('');
+      }
+      fetch('data/studio-rentals.json?v=' + Date.now())
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (!data) return;
+
+          if (data.intro) {
+            setText('sr-intro-heading', data.intro.heading);
+            if (data.intro.body != null) {
+              var b = document.getElementById('sr-intro-body');
+              if (b) b.innerHTML = paragraphs(data.intro.body);
+            }
+            setImg('sr-intro-img', data.intro.image, data.intro.imagePosition);
+          }
+
+          if (data.pricing) {
+            setText('sr-pricing-heading', data.pricing.heading);
+            setImg('sr-pricing-img', data.pricing.image, data.pricing.imagePosition);
+            setText('sr-pricing-note', data.pricing.note);
+
+            var rates = document.getElementById('sr-rates');
+            if (rates && Array.isArray(data.pricing.rates)) {
+              rates.innerHTML = data.pricing.rates.map(function (rate) {
+                var amount = rate.amount || '';
+                var unit = rate.unit ? ' <span>' + rate.unit + '</span>' : '';
+                return '<div>' +
+                  '<div class="sr-rate" style="margin-bottom: var(--space-xs);">' + amount + unit + '</div>' +
+                  '<p style="color: var(--color-text-secondary); margin: 0; padding-left: var(--space-md); border-left: 2px solid var(--color-primary);">' + (rate.detail || '') + '</p>' +
+                '</div>';
+              }).join('');
+            }
+          }
+        })
+        .catch(function (err) { console.error('studio-rentals.json failed to load', err); });
+    })();
   </script>
   <!-- Messenger[ai] chat widget -->
   <script>(function(t,i,o,n,w,a,e){t["bowtieDataToken"]=w;t[w]=t[w]||function(){(t[w].i=t[w].i||[]).push(arguments)};t[w].o=1*new Date;a=i.createElement(o);e=i.getElementsByTagName(o)[0];a.async=1;a.src=n;e.parentNode.insertBefore(a,e)})(window,document,"script","https://s3.amazonaws.com/bowtie.ai/bowtieJS/bowtie_widget.js","sama_yoga_center");</script>
