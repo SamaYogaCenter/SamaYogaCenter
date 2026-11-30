@@ -1,17 +1,17 @@
 /* Design Tokens - Colors, Spacing, Typography */
 :root {
-  /* Colors - Slate gray palette (from the Sama Center logo, #53646b) */
-  --color-primary: #53646b;        /* Logo slate gray */
-  --color-primary-light: #6a7c83;  /* Lighter slate */
-  --color-primary-dark: #3e4b51;   /* Dark slate */
+  /* Colors - Natural tan palette (from the studio blankets and candle holders) */
+  --color-primary: #8b6c50;        /* Basket tan */
+  --color-primary-light: #b39a82;  /* Blanket tan */
+  --color-primary-dark: #6b513d;   /* Deep tan */
 
-  --color-secondary: #4a5a60;      /* Deep slate */
-  --color-secondary-light: #53646b;
-  --color-secondary-dark: #3e4b51;
+  --color-secondary: #7a5d45;      /* Warm brown */
+  --color-secondary-light: #8b6c50;
+  --color-secondary-dark: #6b513d;
 
-  --color-accent: #5f7279;         /* Slate accent */
-  --color-accent-light: #6a7c83;
-  --color-accent-dark: #4a5a60;
+  --color-accent: #9a7b5f;         /* Tan accent */
+  --color-accent-light: #b39a82;
+  --color-accent-dark: #7a5d45;
 
   --color-neutral-100: #ffffff;
   --color-neutral-200: #fafafa;
