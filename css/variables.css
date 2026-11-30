@@ -1,17 +1,17 @@
 /* Design Tokens - Colors, Spacing, Typography */
 :root {
-  /* Colors - Rich magenta/pink palette */
-  --color-primary: #c2185b;        /* Deep magenta pink */
-  --color-primary-light: #d81b60;  /* Slightly brighter magenta */
-  --color-primary-dark: #880e4f;   /* Dark magenta */
+  /* Colors - Slate gray palette (from the Sama Center logo, #53646b) */
+  --color-primary: #53646b;        /* Logo slate gray */
+  --color-primary-light: #6a7c83;  /* Lighter slate */
+  --color-primary-dark: #3e4b51;   /* Dark slate */
 
-  --color-secondary: #ad1457;      /* Rich pink */
-  --color-secondary-light: #c2185b;
-  --color-secondary-dark: #880e4f;
+  --color-secondary: #4a5a60;      /* Deep slate */
+  --color-secondary-light: #53646b;
+  --color-secondary-dark: #3e4b51;
 
-  --color-accent: #d81b60;         /* Bright magenta accent */
-  --color-accent-light: #e91e63;
-  --color-accent-dark: #ad1457;
+  --color-accent: #5f7279;         /* Slate accent */
+  --color-accent-light: #6a7c83;
+  --color-accent-dark: #4a5a60;
 
   --color-neutral-100: #ffffff;
   --color-neutral-200: #fafafa;
