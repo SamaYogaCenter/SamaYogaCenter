@@ -27,13 +27,13 @@
   },
   "membership-12mo": {
     "name": "12 Month Committed",
-    "price": "$185",
+    "price": "$209",
     "cents": ".00",
     "detailNumber": "",
     "detail": "unlimited per month",
     "period": "",
     "features": [
-      { "text": "Save 19% / $43.00 per month", "highlight": true },
+      { "text": "Save 16% / $40.00 per month", "highlight": true },
       { "text": "Unlimited Classes", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "One late cancellation (within 10 hours) or no show per month, $25 fee afterwards", "highlight": false },
@@ -43,13 +43,13 @@
   },
   "membership-6mo": {
     "name": "6 Month Committed",
-    "price": "$205",
+    "price": "$229",
     "cents": ".00",
     "detailNumber": "",
     "detail": "unlimited per month",
     "period": "",
     "features": [
-      { "text": "Save 10% / $23.00 per month", "highlight": true },
+      { "text": "Save 8% / $20.00 per month", "highlight": true },
       { "text": "Unlimited classes", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "One late cancellation (within 10 hours) or no show per month, $25 fee afterwards", "highlight": false },
@@ -59,7 +59,7 @@
   },
   "membership-monthly": {
     "name": "Monthly Unlimited",
-    "price": "$228",
+    "price": "$249",
     "cents": ".00",
     "detailNumber": "",
     "detail": "unlimited per month",
@@ -73,13 +73,13 @@
   },
   "pack-5": {
     "name": "5 Class Pack",
-    "price": "$160",
+    "price": "$190",
     "cents": ".00",
     "detailNumber": "5",
     "detail": "Classes",
     "period": "",
     "features": [
-      { "text": "Save 9% / Per class price $32.00", "highlight": true },
+      { "text": "Save 5% / Per class price $38.00", "highlight": true },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "Expires 45 days after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 10 hours) or no show", "highlight": false }
@@ -87,13 +87,13 @@
   },
   "pack-10": {
     "name": "10 Class Pack",
-    "price": "$300",
+    "price": "$360",
     "cents": ".00",
     "detailNumber": "10",
     "detail": "Classes",
     "period": "",
     "features": [
-      { "text": "Save 14% / Per class price $30.00", "highlight": true },
+      { "text": "Save 10% / Per class price $36.00", "highlight": true },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "Expires 90 days after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 10 hours) or no show", "highlight": false }
@@ -101,13 +101,13 @@
   },
   "pack-20": {
     "name": "20 Class Pack",
-    "price": "$560",
+    "price": "$700",
     "cents": ".00",
     "detailNumber": "20",
     "detail": "Classes",
     "period": "",
     "features": [
-      { "text": "Save 20% / Per class price $28.00", "highlight": true },
+      { "text": "Save 12% / Per class price $35.00", "highlight": true },
       { "text": "Shareable between two people", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "Expires 8 months after purchase", "highlight": false },
