@@ -91,11 +91,11 @@
   "costPriceNote": "Same tuition whether you join in person or online.",
   "costRows": [
     {
-      "label": "Early Bird (through Dec 31st)",
+      "label": "Early Bird (through Dec 31st, 2026)",
       "price": "$3,500"
     },
     {
-      "label": "Regular (from Jan 1st)",
+      "label": "Regular (from Jan 1st, 2027)",
       "price": "$3,750"
     },
     {
