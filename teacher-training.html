@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sama Yoga Academy offers a Yoga Alliance® registered 200-hour yoga teacher training near Westchester, NY and New Canaan, CT. Led by Rebekah Jacobs, E-RYT® 500, YACEP®. Spring 2026 enrollment open.">
+  <meta name="description" content="Sama Yoga Academy offers a Yoga Alliance® registered 200-hour yoga teacher training near Westchester, NY and New Canaan, CT. Led by Rebekah Jacobs, E-RYT® 500, YACEP®. Spring 2027 enrollment open.">
   <meta property="og:title" content="200-Hour Yoga Teacher Training | New Canaan & Westchester | Sama Yoga Academy">
-  <meta property="og:description" content="Sama Yoga Academy offers a Yoga Alliance® registered 200-hour yoga teacher training near Westchester, NY and New Canaan, CT. Led by Rebekah Jacobs, E-RYT® 500, YACEP®. Spring 2026 enrollment open.">
+  <meta property="og:description" content="Sama Yoga Academy offers a Yoga Alliance® registered 200-hour yoga teacher training near Westchester, NY and New Canaan, CT. Led by Rebekah Jacobs, E-RYT® 500, YACEP®. Spring 2027 enrollment open.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://samayogacenter.com/200-hour-yoga-teacher-training-westchester">
   <meta property="og:image" content="https://samayogacenter.com/images/Landing%20Page/Landing_Image1.webp">
@@ -69,6 +69,24 @@
     }
     .tt-cost-buttons .tt-register-btn healcode-widget {
       min-width: 0;
+    }
+
+    /* Early Bird deposit: highlighted line in the cost box + outline button under Register */
+    .tt-deposit-note {
+      font-size: 0.95rem;
+      font-weight: var(--font-weight-bold);
+      color: var(--color-primary);
+      background: #f5f0e8;
+      padding: var(--space-xs) var(--space-sm);
+      margin: var(--space-sm) 0 0;
+      line-height: 1.4;
+    }
+    .tt-deposit-btn {
+      margin-top: var(--space-sm);
+      text-transform: uppercase;
+      font-size: 0.875rem;
+      letter-spacing: 0.02em;
+      background: white;
     }
 
     .tt-hero {
@@ -614,9 +632,9 @@
         "educationalCredentialAwarded": "RYT® 200 — Registered Yoga Teacher (Yoga Alliance®)",
         "occupationalCredentialAwarded": "RYT® 200 — Registered Yoga Teacher (Yoga Alliance®)",
         "programPrerequisites": "No prior certification required. Open to yoga practitioners of all levels.",
-        "timeToComplete": "P7W",
-        "startDate": "2026-04-18",
-        "endDate": "2026-06-07",
+        "timeToComplete": "P9W",
+        "startDate": "2027-03-20",
+        "endDate": "2027-05-16",
         "offers": {
           "@type": "Offer",
           "price": "3500",
@@ -638,10 +656,10 @@
           },
           {
             "@type": "Question",
-            "name": "When does the Spring 2026 yoga teacher training take place?",
+            "name": "When does the Spring 2027 yoga teacher training take place?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The Spring 2026 training runs on weekends from April 18 through June 7, 2026, from 12:30–3:30pm. Training weekends are: April 18–19, April 25–26, May 2–3, May 16–17, May 30–31, and Graduation weekend June 6–7."
+              "text": "The Spring 2027 training runs on weekends from March 20 through May 16, 2027, from 12:30–3:30pm. Training weekends are: March 20–21, March 27–28, April 3–4, April 24–25, May 1–2, and Graduation weekend May 15–16."
             }
           },
           {
@@ -985,11 +1003,11 @@
             <h2 class="tt-heading" id="tt-cost-heading" style="text-align: center; margin-bottom: var(--space-sm);">cost</h2>
             <div class="tt-pricing-box" id="tt-pricing-box">
               <div class="tt-pricing-row">
-                <span class="tt-pricing-row__label">Early Bird (through Aug 1)</span>
+                <span class="tt-pricing-row__label">Early Bird (through Dec 31st, 2026)</span>
                 <span class="tt-pricing-row__price">$3,500</span>
               </div>
               <div class="tt-pricing-row">
-                <span class="tt-pricing-row__label">Regular (from Aug 2)</span>
+                <span class="tt-pricing-row__label">Regular (from Jan 1st, 2027)</span>
                 <span class="tt-pricing-row__price">$3,750</span>
               </div>
               <div class="tt-pricing-row">
@@ -998,12 +1016,14 @@
               </div>
             </div>
             <p id="tt-cost-price-note" style="font-size: 0.85rem; color: var(--color-text-secondary); line-height: 1.4; margin: var(--space-sm) 0 0;">Same tuition whether you join in person or online.</p>
+            <p id="tt-deposit-note" class="tt-deposit-note">Lock in the Early Bird rate with an $850 deposit.</p>
           </div>
           <p id="tt-tuition-includes" style="font-size: 0.95rem; color: var(--color-text-secondary); line-height: 1.55; max-width: 470px; margin-top: var(--space-md); text-wrap: balance;"><strong>Tuition Includes:</strong> Unlimited yoga classes from enrollment through graduation, individualized mentorship, recorded lectures, comprehensive training materials, and no hidden fees.</p>
           <div class="tt-cost-buttons" style="margin-top: var(--space-md); display: flex; gap: var(--space-sm); flex-wrap: wrap; justify-content: center; align-items: stretch;">
             <div class="tt-register-btn"><healcode-widget data-version="0.2" data-link-class="healcode-pricing-option-text-link" data-site-id="10572" data-mb-site-id="210871" data-service-id="10982" data-bw-identity-site="true" data-type="pricing-link" data-inner-html="Register — In-Person" /></div>
             <div class="tt-register-btn"><healcode-widget data-version="0.2" data-link-class="healcode-pricing-option-text-link" data-site-id="10572" data-mb-site-id="210871" data-service-id="10983" data-bw-identity-site="true" data-type="pricing-link" data-inner-html="Register — Online" /></div>
           </div>
+          <a id="tt-deposit-btn" class="btn btn--outline tt-deposit-btn" href="https://clients.mindbodyonline.com/classic/ws?studioid=210871&amp;stype=41&amp;sTG=26&amp;prodId=10994" target="_blank" rel="noopener">Pay $850 Deposit</a>
         </div>
       </div>
     </div>
@@ -1285,6 +1305,21 @@
           pricingBox.innerHTML = d.costRows.map(function(r) {
             return '<div class="tt-pricing-row"><span class="tt-pricing-row__label">' + esc(r.label) + '</span><span class="tt-pricing-row__price">' + esc(r.price) + '</span></div>';
           }).join('');
+        }
+
+        // Early Bird deposit line + button (hidden when the CMS fields are blank)
+        var depNote = document.getElementById('tt-deposit-note');
+        var depBtn = document.getElementById('tt-deposit-btn');
+        if (depNote) {
+          if (d.depositNote) { depNote.textContent = d.depositNote; depNote.style.display = ''; }
+          else depNote.style.display = 'none';
+        }
+        if (depBtn) {
+          if (d.depositNote && d.depositLink) {
+            depBtn.href = d.depositLink;
+            if (d.depositButton) depBtn.textContent = d.depositButton;
+            depBtn.style.display = '';
+          } else depBtn.style.display = 'none';
         }
 
         // Editable section headings, intro tagline, and cost copy

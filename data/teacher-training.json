@@ -89,13 +89,16 @@
   "graduationNote": "This approach allows you to learn, practice, reflect, and apply your knowledge with confidence.",
   "costIntro": "Become a Yoga Alliance® Certified Yoga Teacher.\nLearn to teach the person—so much more than a pose.",
   "costPriceNote": "Same tuition whether you join in person or online.",
+  "depositNote": "Lock in the Early Bird rate with an $850 deposit.",
+  "depositButton": "Pay $850 Deposit",
+  "depositLink": "https://clients.mindbodyonline.com/classic/ws?studioid=210871&stype=41&sTG=26&prodId=10994",
   "costRows": [
     {
-      "label": "Early Bird (through Dec 31st)",
+      "label": "Early Bird (through Dec 31st, 2026)",
       "price": "$3,500"
     },
     {
-      "label": "Regular (from Jan 1st)",
+      "label": "Regular (from Jan 1st, 2027)",
       "price": "$3,750"
     },
     {
