@@ -317,6 +317,9 @@ collections:
           - { label: "Graduation Requirements — Closing line", name: "graduationNote", widget: "text", required: false, hint: "Sentence below the requirement list, shown without a dash. Leave blank to hide." }
           - { label: "Cost — Intro line", name: "costIntro", widget: "text", required: false, hint: "The line above the cost box. Press Enter to split it onto a new line." }
           - { label: "Cost — Note under the prices", name: "costPriceNote", widget: "string", required: false, hint: "Small line under the price list — e.g. Same tuition whether you join in person or online. Leave blank to hide." }
+          - { label: "Cost — Deposit line", name: "depositNote", widget: "string", required: false, hint: "Highlighted line under the prices, e.g. Lock in the Early Bird rate with an $850 deposit. Leave blank to hide the line and the deposit button." }
+          - { label: "Cost — Deposit button text", name: "depositButton", widget: "string", required: false, hint: "e.g. Pay $850 Deposit" }
+          - { label: "Cost — Deposit button link", name: "depositLink", widget: "string", required: false, hint: "The MindBody deposit link. Leave blank to hide the button." }
           - name: "costRows"
             label: "Cost — Price Rows"
             label_singular: "Row"
