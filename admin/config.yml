@@ -70,6 +70,7 @@ collections:
           - { label: "Contact Info Heading", name: "infoTitle", widget: "string", hint: "Heading above the contact details — e.g. contact info." }
           - { label: "Email", name: "email", widget: "string", hint: "Studio email — shown and used for the mailto link, e.g. info@sama-center.com" }
           - { label: "Phone", name: "phone", widget: "string", hint: "Phone number as shown, e.g. 203.594.7077 — the click-to-call link is built from the digits automatically." }
+          - { label: "Text Number", name: "textNumber", widget: "string", hint: "Studio texting number as shown, e.g. 203.894.2413 — the text-message link is built from the digits automatically." }
           - { label: "Address", name: "address", widget: "string", hint: "Studio address — shown and used for the Google Maps link, e.g. 215 Elm Street, New Canaan, CT 06840" }
           - { label: "Parking / Directions Note", name: "parkingNote", widget: "text", hint: "The note under the address about parking and directions." }
 

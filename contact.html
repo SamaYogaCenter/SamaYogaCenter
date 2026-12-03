@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contact Sama Yoga Center at 215 Elm Street, New Canaan, CT 06840. Call 203.594.7077 or send a message. Two minutes from the New Canaan train station.">
+  <meta name="description" content="Contact Sama Yoga Center at 215 Elm Street, New Canaan, CT 06840. Call 203.594.7077, text 203.894.2413 or send a message. Two minutes from the New Canaan train station.">
   <meta property="og:title" content="Contact Sama Yoga Center | 215 Elm Street, New Canaan, CT">
-  <meta property="og:description" content="Contact Sama Yoga Center at 215 Elm Street, New Canaan, CT 06840. Call 203.594.7077 or send a message. Two minutes from the New Canaan train station.">
+  <meta property="og:description" content="Contact Sama Yoga Center at 215 Elm Street, New Canaan, CT 06840. Call 203.594.7077, text 203.894.2413 or send a message. Two minutes from the New Canaan train station.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://samayogacenter.com/contact.html">
   <meta property="og:image" content="https://samayogacenter.com/images/Landing%20Page/Landing_Image1.webp">
@@ -311,7 +311,11 @@
         </div>
         <div class="contact-info__detail contact-info__detail--icon">
           <svg class="contact-info__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
-          <a href="tel:2035947077" id="contact-phone">203.594.7077</a>
+          <span>Call <a href="tel:2035947077" id="contact-phone">203.594.7077</a> <span style="color: var(--color-text-secondary);">(voicemail)</span></span>
+        </div>
+        <div class="contact-info__detail contact-info__detail--icon">
+          <svg class="contact-info__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          <span>Text <a href="sms:+12038942413" id="contact-text">203.894.2413</a></span>
         </div>
         <div class="contact-info__detail contact-info__detail--icon contact-info__detail--icon-top">
           <svg class="contact-info__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -384,6 +388,7 @@
           <div class="footer__right-row">
             <span class="footer__right-heading">Contact Us</span>
             <a href="contact.html" class="footer__contact-link">Reach out &rarr;</a>
+            <a href="sms:+12038942413" class="footer__contact-link">Text 203.894.2413</a>
           </div>
           <div class="footer__right-row">
             <span class="footer__right-heading">Join our Newsletter</span>
@@ -464,6 +469,10 @@
           if (data.phone) {
             var ph = document.getElementById('contact-phone');
             if (ph) { ph.textContent = data.phone; ph.href = 'tel:' + String(data.phone).replace(/[^0-9+]/g, ''); }
+          }
+          if (data.textNumber) {
+            var tx = document.getElementById('contact-text');
+            if (tx) { tx.textContent = data.textNumber; var dg = String(data.textNumber).replace(/[^0-9]/g, ''); tx.href = 'sms:+' + (dg.length === 10 ? '1' + dg : dg); }
           }
           if (data.address) {
             var ad = document.getElementById('contact-address');
