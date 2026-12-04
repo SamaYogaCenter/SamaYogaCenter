@@ -1003,9 +1003,13 @@
       });
     }
 
+    // A MindBody Marketing Link (go.mindbodyonline.com) in the Register Link field wins over the
+    // older Service ID widget, so events can be switched one at a time from the CMS.
+    const isMbLink = l => /^https:\/\/go\.mindbodyonline\.com\//.test(l || '');
+
     function renderPricing(pricing) {
       return pricing.map(p => {
-        const btn = p.serviceId
+        const btn = (p.serviceId && !isMbLink(p.link))
           ? `<div style="display:inline-flex;"><healcode-widget data-version="0.2" data-link-class="healcode-pricing-option-text-link" data-site-id="10572" data-mb-site-id="210871" data-service-id="${p.serviceId}" data-bw-identity-site="true" data-type="pricing-link" data-inner-html="REGISTER"></healcode-widget></div>`
           : `<a href="${p.link || '#'}" class="btn btn--primary">REGISTER</a>`;
         return `
@@ -1020,7 +1024,7 @@
 
     function renderCard(event) {
       const firstPricing = event.pricing && event.pricing[0] ? event.pricing[0] : null;
-      const btn = firstPricing && firstPricing.serviceId
+      const btn = firstPricing && firstPricing.serviceId && !isMbLink(firstPricing.link)
         ? `<div class="event-card__button" style="align-self:flex-start;padding:0;"><healcode-widget data-version="0.2" data-link-class="healcode-pricing-option-text-link" data-site-id="10572" data-mb-site-id="210871" data-service-id="${firstPricing.serviceId}" data-bw-identity-site="true" data-type="pricing-link" data-inner-html="REGISTER"></healcode-widget></div>`
         : `<a href="${firstPricing ? (firstPricing.link || '#') : '#'}" class="btn btn--primary event-card__button">REGISTER</a>`;
       return `

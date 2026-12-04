@@ -1924,7 +1924,7 @@
 
       function renderPricingCols(pricing) {
         return (pricing || []).map(function (p) {
-          var btn = p.serviceId
+          var btn = (p.serviceId && !/^https:\/\/go\.mindbodyonline\.com\//.test(p.link || ''))
             ? '<healcode-widget data-version="0.2" data-link-class="healcode-pricing-option-text-link" data-site-id="10572" data-mb-site-id="210871" data-service-id="' + escapeHtml(p.serviceId) + '" data-bw-identity-site="true" data-type="pricing-link" data-inner-html="Register"></healcode-widget>'
             : '<a href="' + escapeHtml(p.link || '#') + '" class="btn btn--primary">Register</a>';
           return '<div class="tt-ky-pricing-col">' +
@@ -1981,7 +1981,7 @@
           var shortTitle = e.title.replace(/^Master Class:\s*/i, '');
           var p0 = (e.pricing && e.pricing[0]) ? e.pricing[0] : {};
           var price = p0.price || '$150';
-          var btn = p0.serviceId
+          var btn = (p0.serviceId && !/^https:\/\/go\.mindbodyonline\.com\//.test(p0.link || ''))
             ? '<healcode-widget data-version="0.2" data-link-class="healcode-pricing-option-text-link" data-site-id="10572" data-mb-site-id="210871" data-service-id="' + escapeHtml(p0.serviceId) + '" data-bw-identity-site="true" data-type="pricing-link" data-inner-html="Register"></healcode-widget>'
             : '<a href="' + escapeHtml(p0.link || '#') + '" class="btn btn--primary">Register</a>';
           return '<div class="tt-ky-pricing-col">' +
