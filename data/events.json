@@ -257,7 +257,7 @@
       "showOnTrainingPage": false,
       "pricing": [
         {
-          "link": "#https://clients.mindbodyonline.com/classic/ws?studioid=210871&stype=41&sTG=25&prodId=10984",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdeziK2?mbo_src=links-shortcuts",
           "price": "$65",
           "serviceId": "10984",
           "label": "General"
@@ -278,7 +278,7 @@
       "showOnTrainingPage": false,
       "pricing": [
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdeziN5?mbo_src=links-shortcuts",
           "price": "$55",
           "label": "Ticket",
           "serviceId": "10987"
