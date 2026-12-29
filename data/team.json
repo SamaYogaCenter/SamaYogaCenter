@@ -22,18 +22,18 @@
       "bio": "Amy is a leader in our community, serving as art educator and lead at a private school in Greenwich. She is a graduate of Sama Yoga Academy's YTT-200-hour and Restorative Teacher Training programs and a mentor for Sama Academy. Amy's experience and steady presence guide us into harmony.\n\nIn 2020 Amy founded bilden farmacy, hand-poured candles available here at Sama that offer rituals from the mat to your home. She is an artist, art educator and marathon runner and can not wait to welcome you."
     },
     {
+      "imagePosition": "center top",
+      "hidden": false,
+      "name": "Ashley",
+      "image": "/images/uploads/img_9509-1-.jpg",
+      "bio": "Like many in our community, Ashley recently made the move from New York City. She holds a Master's degree in Media Management from Syracuse University and spent 15 years in corporate communications and public relations. A proud graduate of Sama Yoga Academy's 200-hour Yoga Teacher Training and Kids Yoga Teacher Training, she is thrilled to be part of the Sama community. When she's not at the studio, Ashley is chasing her two young children or singing along to a favorite musical. She loves getting to know each client and can't wait to meet you!\n\n"
+    },
+    {
       "name": "Denise",
       "image": "/images/OurTeam/DeniseNew.webp",
       "imagePosition": "center top",
       "hidden": false,
       "bio": "After a career in Finance and 10 years abroad, Denise and her family settled in Darien, CT. She was an avid Sama student and developed into a proud graduate of Sama Yoga Academy's 200 Hour YTT, Sama's 30 Hour Kids and Sama's 25 Hour Restorative YTT. She dedicates some of her time to volunteering including the Norwalk Grassroots Tennis & Education Center.\n\nShe loves her family dog walks, neighborhood runs, friendly tennis matches and time on her mat. Denise believes that one secret to maintaining an active lifestyle is finding a little time to slow down. She invites you to come to your mat, take a breath and move mindfully so you are energized ready for your day."
-    },
-    {
-      "name": "Holly",
-      "image": "/images/uploads/samaacademyjune26-21.jpg",
-      "imagePosition": "50% 20%",
-      "hidden": false,
-      "bio": "Holly is an RYT 200 Yoga Instructor and Sama Academy graduate. A lifelong resident of New Canaan, she and her husband raised their two adult children in the community they proudly call home. After her journey through cancer and into remission, Holly discovered yoga while exploring a deeper path to wellness. The grounding practice became life-changing, inspiring her to share its ability to cultivate strength, resilience, and calm. Through mindful movement and breath, she hopes every student leaves class feeling more grounded than when they arrived."
     },
     {
       "name": "Mary",
@@ -62,13 +62,6 @@
       "imagePosition": "center top",
       "hidden": false,
       "bio": "Graduate of Sama Academy's YTT-200-hour and Children's Teacher Training. With a Masters in educational psychology and undergrad in Human Development and Family Science, Zach is passionate about every human being being heard and seen, He is a graduate of Sama Yoga Academy's 200 hr YTT program and is currently an elementary school teacher in Bridgeport, CT. Through his mindful flows and innate kindness, Zach shares that he started yoga as an adult and is eager to meet you where you are."
-    },
-    {
-      "imagePosition": "center top",
-      "hidden": false,
-      "name": "Ashley",
-      "image": "/images/uploads/img_9509-1-.jpg",
-      "bio": "Like many in our community, Ashley recently made the move from New York City. She holds a Master's degree in Media Management from Syracuse University and spent 15 years in corporate communications and public relations. A proud graduate of Sama Yoga Academy's 200-hour Yoga Teacher Training and Kids Yoga Teacher Training, she is thrilled to be part of the Sama community. When she's not at the studio, Ashley is chasing her two young children or singing along to a favorite musical. She loves getting to know each client and can't wait to meet you!\n\n"
     }
   ],
   "substitutes": [
@@ -99,6 +92,13 @@
       "imagePosition": "center top",
       "hidden": false,
       "bio": "With three children and a Darien, CT native, Heather understands the pressures and joys of managing our time and priorities. As a proud graduate of Sama Yoga Academy's Teacher Training Program, she has taken yoga from passion to priority. She is always a student and here to support you. \"Welcome – may you be comfortable, safe and flexible in mind and body on your mat and into your day.\""
+    },
+    {
+      "imagePosition": "center top",
+      "hidden": false,
+      "name": "Holly",
+      "image": "/images/uploads/samaacademyjune26-21.jpg",
+      "bio": "Holly is an RYT 200 Yoga Instructor and Sama Academy graduate. A lifelong resident of New Canaan, she and her husband raised their two adult children in the community they proudly call home. After her journey through cancer and into remission, Holly discovered yoga while exploring a deeper path to wellness. The grounding practice became life-changing, inspiring her to share its ability to cultivate strength, resilience, and calm. Through mindful movement and breath, she hopes every student leaves class feeling more grounded than when they arrived."
     },
     {
       "name": "Megan",
