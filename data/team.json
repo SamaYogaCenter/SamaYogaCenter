@@ -46,7 +46,7 @@
       "name": "Sarah",
       "image": "/images/OurTeam/Sarah.webp",
       "imagePosition": "center top",
-      "hidden": false,
+      "hidden": true,
       "bio": "Sarah began practicing yoga over 7 years ago in search of balance, harmony, and inner strength, and immediately fell in love. As a graduate of Sama Yoga Academy's 200-hour Yoga Teacher Training, she seeks to offer the support and steady easefulness that yoga has brought to her life in every one of her classes.\n\nOutside the studio, Sarah bounces between Norwalk and New York City working in book publishing and fills her free time with long runs, crochet projects, and matcha lattes. She is a cat mom and dog walking volunteer at a local shelter and will always say yes to seeing a picture of your pet.\n\nSarah invites you to leave your day at the door and join her on the mat for an hour of blissful unplugging, joyful movement, and the occasional fiery flow."
     },
     {
@@ -134,6 +134,13 @@
       "imagePosition": "center top",
       "hidden": false,
       "bio": "Sara is a proud graduate of Sama Yoga Academy's 200 hr YTT, and Savannah College of Art and Design with a major in fashion design. She works as a sewing and crafting teacher in Darien and Greenwich, designs clothes, knits and crochets in her free time."
+    },
+    {
+      "imagePosition": "center top",
+      "hidden": false,
+      "name": "Sarah",
+      "image": "/images/uploads/sarah-howard.jpg",
+      "bio": "Sarah began practicing yoga over 7 years ago in search of balance, harmony, and inner strength, and immediately fell in love. As a graduate of Sama Yoga Academy's 200-hour Yoga Teacher Training, she seeks to offer the support and steady easefulness that yoga has brought to her life in every one of her classes.\n\nOutside the studio, Sarah bounces between Norwalk and New York City working in book publishing and fills her free time with long runs, crochet projects, and matcha lattes. She is a cat mom and dog walking volunteer at a local shelter and will always say yes to seeing a picture of your pet.\n\nSarah invites you to leave your day at the door and join her on the mat for an hour of blissful unplugging, joyful movement, and the occasional fiery flow."
     }
   ]
 }
