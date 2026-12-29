@@ -314,6 +314,27 @@
       "image": "/images/uploads/img.jpg",
       "description": "Before the year asks anything of you, sit down with a pencil and clear your mind. Dr. Leonaura Rhodes guides forty-five minutes of reflective journaling; then our founder, Rebekah leads forty-five minutes of restorative yoga so what you have written can settle. There is nothing to get right and nothing to perform. All supplies and premium props are provided. \n\n \n\nDr. Leonaura Rhodes is a UK general practitioner, a neuroscience expert, life and journaling coach. She brings a gentle, unhurried way to help women write their way back to themselves. \n\n \n\nRebekah Jacobs is the founder of the award-winning Sama Center + Academy, a Yoga Alliance-accredited studio voted Best Studio every year since 2023. With 20 years of experience and multiple certifications in yoga and Pilates, she blends functional strength, mobility, breathwork, and nervous system regulation in her teaching and private coaching. She loves partnering with fellow wellness leaders to create experiences that help people move well and feel at home in their bodies.\n\n \n\nSmall by intention. Reserve to secure your spot.",
       "instructor": "Dr. Leonaura Rhodes + Sama's Founder, Rebekah Jacobs"
+    },
+    {
+      "imagePosition": "center top",
+      "showOnTrainingPage": false,
+      "pricing": [
+        {
+          "link": "#",
+          "label": "Ticket",
+          "price": "$250",
+          "serviceId": "10999"
+        }
+      ],
+      "hidden": false,
+      "cardDescription": "Set down the old year and step into the new one with intention. Join us for an intimate crystal ceremony, and leave with a bath blend made by your own hands.",
+      "time": "1:00 - 3:00 PM",
+      "date": "Sunday, January 24th, 2027",
+      "title": "begin anew: a stone, an intention, a new year",
+      "id": "crystal-healing-stone-essential oils",
+      "image": "/images/uploads/img-1.jpg",
+      "description": "Begin the year with a stone in your hand, not a list of resolutions. Deborah Marshall leads a crystal ceremony for the new year, you will choose a stone for its beauty and the quality it is said to hold, set down what the past year asked of you, and name what you are calling in. Then make your own bath crystal mix with the Welltress house blend of essential oils to take home.  \n\nDeborah is based in Sag Harbor, NY, and serves as a practitioner at Shou Sugi Ban House, leading the Crystal Journey healing arts sessions.  \n\nCome alone or bring a friend. Most women come on their own and leave having met someone kind.",
+      "instructor": "Deborah Marshall of Shou Sugi Ban House"
     }
   ]
 }
