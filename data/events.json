@@ -345,6 +345,12 @@
           "label": "Ticket",
           "price": "$65",
           "serviceId": "11001"
+        },
+        {
+          "link": "#",
+          "label": "Member",
+          "price": "$55",
+          "serviceId": "11004"
         }
       ],
       "hidden": false,
@@ -354,7 +360,7 @@
       "title": "meet the author, tea + discussion",
       "id": "book-author-stretch",
       "image": "/images/uploads/images-2.jpg",
-      "description": "Come for the stretch and leave with something you can use. After some easy, unhurried movement, join Holly Hurd, author of *The Life-Changing Power of One Question*, for tea and a relaxed conversation. You'll learn practical ways to find clarity, build confidence, and choose a direction when your life or career is shifting.\n\nHolly is a two time author and sought-after expert, sharing her wisdom through speaking engagements, publications, and media. Her book, “Venture Mom: From Idea to Income in Just 12 Weeks,” guides women in nurturing ideas, naming and branding their ventures, and marketing them. Her second book takes the reader on a journey to figure out what’s next in their lives and how to find more joy and fulfillment. \n\nHolly’s journey into entrepreneurship began at 25. She gained fame on Wall Street for managing her fund, earning recognition in Futures Magazine, USA Today, and Fortune’s “People to Watch” column.\n\nStay for questions and book signing. Your signed copy is our gift to you.",
+      "description": "Come for a stretch and leave with something you can use. After some easy, unhurried movement, join Holly Hurd, author of *The Life-Changing Power of One Question*, for tea and a relaxed conversation. You'll learn practical ways to find clarity, build confidence, and choose a direction when your life or career is shifting.\n\nHolly is a two time author and sought-after expert, sharing her wisdom through speaking engagements, publications, and media. Her book, “Venture Mom: From Idea to Income in Just 12 Weeks,” guides women in nurturing ideas, naming and branding their ventures, and marketing them. Her second book takes the reader on a journey to figure out what’s next in their lives and how to find more joy and fulfillment. \n\nHolly’s journey into entrepreneurship began at 25. She gained fame on Wall Street for managing her fund, earning recognition in Futures Magazine, USA Today, and Fortune’s “People to Watch” column.\n\nStay for questions and book signing. Your signed copy is our gift to you.",
       "instructor": "Author Holly Hurd"
     },
     {
