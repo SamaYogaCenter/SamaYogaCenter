@@ -335,6 +335,27 @@
       "image": "/images/uploads/img-1.jpg",
       "description": "Begin the year with a stone in your hand, not a list of resolutions. Deborah Marshall leads a crystal ceremony for the new year, you will choose a stone for its beauty and the quality it is said to hold, set down what the past year asked of you, and name what you are calling in. Then make your own bath crystal mix with the Welltress house blend of essential oils to take home.  \n\nDeborah is based in Sag Harbor, NY, and serves as a practitioner at Shou Sugi Ban House, leading the Crystal Journey healing arts sessions.  \n\nCome alone or bring a friend. Most women come on their own and leave having met someone kind.",
       "instructor": "Deborah Marshall of Shou Sugi Ban House"
+    },
+    {
+      "imagePosition": "center top",
+      "showOnTrainingPage": false,
+      "pricing": [
+        {
+          "link": "#",
+          "label": "Ticket",
+          "price": "$65",
+          "serviceId": "11001"
+        }
+      ],
+      "hidden": false,
+      "cardDescription": "Join Holly Hurd and Sama Center for an afternoon of conversation, stretch, tea and a book signing for 'The Life-Changing Power of One Question'. Every guest takes home a free signed copy.",
+      "time": "1:00-2:30 PM",
+      "date": "Saturday, February 27th, 2027",
+      "title": "meet the author, tea + discussion",
+      "id": "book-author-stretch",
+      "image": "/images/uploads/images-2.jpg",
+      "description": "Come for the stretch and leave with something you can use. After some easy, unhurried movement, join Holly Hurd, author of *The Life-Changing Power of One Question*, for tea and a relaxed conversation. You'll learn practical ways to find clarity, build confidence, and choose a direction when your life or career is shifting.\n\nHolly is a two time author and sought-after expert, sharing her wisdom through speaking engagements, publications, and media. Her book, “Venture Mom: From Idea to Income in Just 12 Weeks,” guides women in nurturing ideas, naming and branding their ventures, and marketing them. Her second book takes the reader on a journey to figure out what’s next in their lives and how to find more joy and fulfillment. \n\nHolly’s journey into entrepreneurship began at 25. She gained fame on Wall Street for managing her fund, earning recognition in Futures Magazine, USA Today, and Fortune’s “People to Watch” column.\n\nStay for questions and book signing. Your signed copy is our gift to you.",
+      "instructor": "Author Holly Hurd"
     }
   ]
 }
