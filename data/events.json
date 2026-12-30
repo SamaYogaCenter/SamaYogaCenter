@@ -62,27 +62,27 @@
       "showOnTrainingPage": true,
       "pricing": [
         {
-          "label": "General",
-          "price": "$150",
-          "serviceId": "10942",
+          "label": "Ticket",
+          "price": "$75",
+          "serviceId": "11007",
           "link": "#"
         },
         {
-          "label": "Master Class Bundle",
-          "price": "$420",
-          "serviceId": "10961",
+          "label": "Member",
+          "price": "$65",
+          "serviceId": "11008",
           "link": "#"
         }
       ],
       "hidden": false,
-      "cardDescription": "Deepen your inversion practice with Rebekah Jacobs. Build strength, alignment, and confidence.",
-      "time": "12:30-2:30 PM",
-      "date": "Saturday, July 11th, 2026",
-      "dateISO": "2026-07-11",
-      "title": "Master Class: Inversions",
+      "cardDescription": "You're strong enough to fly. Join Rebekah for an inversion workshop that meets you where you are and helps you move into your next best level, building your foundation, courage, and strength with individual support. First-timers welcome. ",
+      "time": "2:00-3:30 PM",
+      "date": "Sunday, February 21st, 2027",
+      "dateISO": "",
+      "title": "master class: strong enough to fly",
       "id": "inversions",
-      "image": "/images/OurTeam/Rebekah-portrait.webp",
-      "description": "Find lightness. Overcome fears. Develop deep inner confidence: Inversions.\n\nEnjoy the many benefits of inverted poses, whether you are just beginning or moving deeper. Inverted poses help us to reverse the aging process, stimulate the endocrine system, bringing balance & confidence into every aspect of our lives.\n\nTurn your world upside down and let Rebekah guide you with her experienced, nurturing approach and support. Learn how to invert safely through specific intention and alignment. This workshop will include a warm-up to prepare us for some of the most potent inversions including Downward Facing Dog, Headstand, and Handstand. Move at your own pace and flip up your day with a little adventure!",
+      "image": "/images/uploads/l1030472.jpg",
+      "description": "Build the foundation. Amplify your courage and strength. Take your time, and take flight.\n\nMoving upside down can feel intimidating, especially when a class moves quickly. This workshop slows everything down, giving you the time, tools, and individual support to invert with confidence.\n\nWherever you're starting from, Rebekah will help you find your next best level, beginning with the shoulder stability, core strength, and alignment that hold you up. We'll refine downward dog, then move into versions of forearm stand, headstand, and handstand. You'll practice at your own pace with individual support and hands-on guidance as needed.\n\nWhether you're kicking up for the first time or refining a pose you've worked on for years, you'll leave with a stronger foundation and a clear mind to fly. \n\nNo inversion experience is needed. Space is limited so everyone receives individual attention. Reserve your spot.",
       "instructor": "Rebekah Jacobs"
     },
     {
