@@ -152,8 +152,8 @@ collections:
                 fields:
                   - { label: "Tier Label", name: "label", widget: "string", hint: "e.g. Early Bird (by May 14th) · Member · General · Master Class Bundle" }
                   - { label: "Price", name: "price", widget: "string", hint: "e.g. $95" }
-                  - { label: "MindBody Service ID", name: "serviceId", widget: "string", required: false, hint: "The Service ID from MindBody for this pricing tier — powers the Register button. Ask Abby if unsure." }
-                  - { label: "Register Link (MindBody Marketing Link)", name: "link", widget: "string", default: "#", required: false, hint: "Paste the link from MindBody → Marketing → Links (starts with https://go.mindbodyonline.com/). When filled in, the Register button uses this link instead of the Service ID." }
+                  - { label: "Booking Link (recommended)", name: "link", widget: "string", required: false, hint: "Paste the FULL Mindbody booking link here — the whole URL, e.g. https://go.mindbodyonline.com/book/... (from Marketing → Promote → Links), or any full https:// Mindbody link. This powers the Register button AND automatically adds buyers to the event roster. When you use this, leave the Service ID below blank." }
+                  - { label: "MindBody Service ID (legacy — does NOT add to roster)", name: "serviceId", widget: "string", required: false, hint: "Older method: just the numeric ID (e.g. 11001), not a full link. Only use this if you don't have a full booking link above. Note: purchases made through the Service ID are NOT added to the event roster — prefer the Booking Link." }
 
   - name: "classes"
     label: "Class Descriptions"
