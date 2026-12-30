@@ -62,34 +62,6 @@
       "showOnTrainingPage": true,
       "pricing": [
         {
-          "label": "Ticket",
-          "price": "$75",
-          "serviceId": "11007",
-          "link": "#"
-        },
-        {
-          "label": "Member",
-          "price": "$65",
-          "serviceId": "11008",
-          "link": "#"
-        }
-      ],
-      "hidden": false,
-      "cardDescription": "You're strong enough to fly. Join Rebekah for an inversion workshop that meets you where you are and helps you move into your next best level, building your foundation, courage, and strength with individual support. First-timers welcome. ",
-      "time": "2:00-3:30 PM",
-      "date": "Sunday, February 21st, 2027",
-      "dateISO": "",
-      "title": "master class: strong enough to fly",
-      "id": "inversions",
-      "image": "/images/uploads/sama_x_darien_sport_shop-018-4.jpg",
-      "description": "Build the foundation. Amplify your courage and strength. Take your time, and take flight.\n\nMoving upside down can feel intimidating, especially when a class moves quickly. This workshop slows everything down, giving you the time, tools, and individual support to invert with confidence.\n\nWherever you're starting from, Rebekah will help you find your next best level, beginning with the shoulder stability, core strength, and alignment that hold you up. We'll refine downward dog, then move into versions of forearm stand, headstand, and handstand. You'll practice at your own pace with individual support and hands-on guidance as needed.\n\nWhether you're kicking up for the first time or refining a pose you've worked on for years, you'll leave with a stronger foundation and a clear mind to fly. \n\nNo inversion experience is needed. Space is limited so everyone receives individual attention. Reserve your spot.",
-      "instructor": "Rebekah Jacobs"
-    },
-    {
-      "imagePosition": "center 60%",
-      "showOnTrainingPage": true,
-      "pricing": [
-        {
           "label": "General",
           "price": "$150",
           "serviceId": "10944",
@@ -386,9 +358,37 @@
       "date": "Saturday, February 13th, 2027",
       "title": "108 salutations + savasana special",
       "id": "sun salutation-sweat-savasana-sacred",
-      "image": "/images/uploads/anna.sweet.smile.jpg",
+      "image": "/images/uploads/anna-cute.jpg",
       "description": "One breath, one movement, 108 times.\n\nJoin Anna for a fiery moving meditation built on one of yoga's most beloved traditions. The number 108 has long been considered sacred in yoga, and practicing 108 sun salutations is a way to mark a moment, set an intention, and discover what you're capable of.\n\nWe'll move through the salutations together in rounds, letting breath and repetition quiet the mind and the energy of the room carry us forward. Then we'll let it all go in a long, well-earned savasana.\n\nYou don't have to complete all 108. Modify, rest, and rejoin whenever you like. Some sun salutation experience is helpful.\n\nCome on your own, or bring someone you love for a meaningful start to Valentine's weekend. Space is limited, so reserve your spot.",
       "instructor": "Anna Önnerud"
+    },
+    {
+      "imagePosition": "center 60%",
+      "showOnTrainingPage": true,
+      "pricing": [
+        {
+          "label": "Ticket",
+          "price": "$75",
+          "serviceId": "11007",
+          "link": "#"
+        },
+        {
+          "label": "Member",
+          "price": "$65",
+          "serviceId": "11008",
+          "link": "#"
+        }
+      ],
+      "hidden": false,
+      "cardDescription": "You're strong enough to fly. Join Rebekah for an inversion workshop that meets you where you are and helps you move into your next best level, building your foundation, courage, and strength with individual support. First-timers welcome. ",
+      "time": "2:00-3:30 PM",
+      "date": "Sunday, February 21st, 2027",
+      "dateISO": "",
+      "title": "master class: strong enough to fly",
+      "id": "inversions",
+      "image": "/images/uploads/sama_x_darien_sport_shop-018-4.jpg",
+      "description": "Build the foundation. Amplify your courage and strength. Take your time, and take flight.\n\nMoving upside down can feel intimidating, especially when a class moves quickly. This workshop slows everything down, giving you the time, tools, and individual support to invert with confidence.\n\nWherever you're starting from, Rebekah will help you find your next best level, beginning with the shoulder stability, core strength, and alignment that hold you up. We'll refine downward dog, then move into versions of forearm stand, headstand, and handstand. You'll practice at your own pace with individual support and hands-on guidance as needed.\n\nWhether you're kicking up for the first time or refining a pose you've worked on for years, you'll leave with a stronger foundation and a clear mind to fly. \n\nNo inversion experience is needed. Space is limited so everyone receives individual attention. Reserve your spot.",
+      "instructor": "Rebekah Jacobs"
     },
     {
       "imagePosition": "center top",
