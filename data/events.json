@@ -389,6 +389,33 @@
       "image": "/images/uploads/anna.sweet.smile.jpg",
       "description": "One breath, one movement, 108 times.\n\nJoin Anna for a fiery moving meditation built on one of yoga's most beloved traditions. The number 108 has long been considered sacred in yoga, and practicing 108 sun salutations is a way to mark a moment, set an intention, and discover what you're capable of.\n\nWe'll move through the salutations together in rounds, letting breath and repetition quiet the mind and the energy of the room carry us forward. Then we'll let it all go in a long, well-earned savasana.\n\nYou don't have to complete all 108. Modify, rest, and rejoin whenever you like. Some sun salutation experience is helpful.\n\nCome on your own, or bring someone you love for a meaningful start to Valentine's weekend. Space is limited, so reserve your spot.",
       "instructor": "Anna Önnerud"
+    },
+    {
+      "imagePosition": "center top",
+      "showOnTrainingPage": false,
+      "pricing": [
+        {
+          "link": "#",
+          "label": "Ticket",
+          "price": "$75",
+          "serviceId": "11000"
+        },
+        {
+          "link": "#",
+          "label": "Member",
+          "price": "$65",
+          "serviceId": "11006"
+        }
+      ],
+      "hidden": false,
+      "cardDescription": "A spring gathering hosted by three female founders. Join the women behind Trilume, Espalier Natural Botanics, and Sama Center for soothing yoga with Sicily, tea, event-only specials on Trilume's organic cotton wear, and samples of Espalier's hydrating serums. This afternoon is for you.",
+      "time": "2:00 - 3:30 PM",
+      "date": "Saturday, May 8th, 2027 ",
+      "title": "the spoil yourself social",
+      "id": "self-care-taking-good-care-bonatic-organic",
+      "image": "/images/uploads/face.jpg",
+      "description": "This spring, spoil yourself. Three women business owners are coming together at Sama Center for an afternoon of soft layers, glowing skin, and good company.\n\nUnwind with a sweet, soothing yoga practice led by Sicily. Then stay for tea together, a chance to connect, share a laugh, and meet someone new. While you sip, shop Trilume's beautiful organic cotton wear, with specials just for the event, and sample Espalier's hydrating serums for fresh, youthful-looking skin.\n\nIf you spend your days taking care of everyone and everything else, this afternoon is for you.\n\n**Your hosts**\nSicily Bennett, Trilume\nKimberly Hovstadius, Espalier Natural Botanics\nRebekah Jacobs, Sama Center + Academy\n\nCome on your own, or bring a friend you love. Reserve your spot.",
+      "instructor": "3 Female Founders - Sicily Bennett (of Trilume), Kimberly Hovstadius (of Espalier Natural Botanics) and Rebekah Jacobs (of Sama)"
     }
   ]
 }
