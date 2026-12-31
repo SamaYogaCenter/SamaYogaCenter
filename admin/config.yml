@@ -425,6 +425,44 @@ collections:
                 fields:
                   - { label: "Text", name: "text", widget: "string" }
                   - { label: "Highlight (savings)", name: "highlight", widget: "boolean", default: false, required: false }
+          - name: "reformer-intro"
+            label: "Pilates Reformer Intro — Intro Offer"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Price", name: "price", widget: "string", hint: "e.g. $99  (or 'Any Amount' for the gift card)" }
+              - { label: "Cents", name: "cents", widget: "string", required: false, hint: "Usually .00 — leave blank for 'Any Amount'" }
+              - { label: "Big number (optional)", name: "detailNumber", widget: "string", required: false, hint: "Large number shown before the detail, e.g. 1, 5, 10 — leave blank if none" }
+              - { label: "Detail", name: "detail", widget: "string", required: false, hint: "Line next to the price, e.g. unlimited for 14 days · Class · Classes · unlimited per month" }
+              - { label: "Period (optional)", name: "period", widget: "string", required: false, hint: "Small line under the price — usually blank (e.g. 'You choose')" }
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                summary: "{{fields.text}}"
+                hint: "Bullet points shown on the card. Turn on Highlight for the green savings line."
+                fields:
+                  - { label: "Text", name: "text", widget: "string" }
+                  - { label: "Highlight (savings)", name: "highlight", widget: "boolean", default: false, required: false }
+          - name: "reformer-single"
+            label: "Pilates Reformer Single Class — Intro Offer"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Price", name: "price", widget: "string", hint: "e.g. $99  (or 'Any Amount' for the gift card)" }
+              - { label: "Cents", name: "cents", widget: "string", required: false, hint: "Usually .00 — leave blank for 'Any Amount'" }
+              - { label: "Big number (optional)", name: "detailNumber", widget: "string", required: false, hint: "Large number shown before the detail, e.g. 1, 5, 10 — leave blank if none" }
+              - { label: "Detail", name: "detail", widget: "string", required: false, hint: "Line next to the price, e.g. unlimited for 14 days · Class · Classes · unlimited per month" }
+              - { label: "Period (optional)", name: "period", widget: "string", required: false, hint: "Small line under the price — usually blank (e.g. 'You choose')" }
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                summary: "{{fields.text}}"
+                hint: "Bullet points shown on the card. Turn on Highlight for the green savings line."
+                fields:
+                  - { label: "Text", name: "text", widget: "string" }
+                  - { label: "Highlight (savings)", name: "highlight", widget: "boolean", default: false, required: false }
           - name: "membership-12mo"
             label: "12 Month Committed — Membership"
             widget: "object"
@@ -522,6 +560,63 @@ collections:
                   - { label: "Highlight (savings)", name: "highlight", widget: "boolean", default: false, required: false }
           - name: "pack-20"
             label: "20 Class Pack — Class Package"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Price", name: "price", widget: "string", hint: "e.g. $99  (or 'Any Amount' for the gift card)" }
+              - { label: "Cents", name: "cents", widget: "string", required: false, hint: "Usually .00 — leave blank for 'Any Amount'" }
+              - { label: "Big number (optional)", name: "detailNumber", widget: "string", required: false, hint: "Large number shown before the detail, e.g. 1, 5, 10 — leave blank if none" }
+              - { label: "Detail", name: "detail", widget: "string", required: false, hint: "Line next to the price, e.g. unlimited for 14 days · Class · Classes · unlimited per month" }
+              - { label: "Period (optional)", name: "period", widget: "string", required: false, hint: "Small line under the price — usually blank (e.g. 'You choose')" }
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                summary: "{{fields.text}}"
+                hint: "Bullet points shown on the card. Turn on Highlight for the green savings line."
+                fields:
+                  - { label: "Text", name: "text", widget: "string" }
+                  - { label: "Highlight (savings)", name: "highlight", widget: "boolean", default: false, required: false }
+          - name: "reformer-5"
+            label: "Pilates Reformer 5-Pack — Reformer Package"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Price", name: "price", widget: "string", hint: "e.g. $99  (or 'Any Amount' for the gift card)" }
+              - { label: "Cents", name: "cents", widget: "string", required: false, hint: "Usually .00 — leave blank for 'Any Amount'" }
+              - { label: "Big number (optional)", name: "detailNumber", widget: "string", required: false, hint: "Large number shown before the detail, e.g. 1, 5, 10 — leave blank if none" }
+              - { label: "Detail", name: "detail", widget: "string", required: false, hint: "Line next to the price, e.g. unlimited for 14 days · Class · Classes · unlimited per month" }
+              - { label: "Period (optional)", name: "period", widget: "string", required: false, hint: "Small line under the price — usually blank (e.g. 'You choose')" }
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                summary: "{{fields.text}}"
+                hint: "Bullet points shown on the card. Turn on Highlight for the green savings line."
+                fields:
+                  - { label: "Text", name: "text", widget: "string" }
+                  - { label: "Highlight (savings)", name: "highlight", widget: "boolean", default: false, required: false }
+          - name: "reformer-10"
+            label: "Pilates Reformer 10-Pack — Reformer Package"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Price", name: "price", widget: "string", hint: "e.g. $99  (or 'Any Amount' for the gift card)" }
+              - { label: "Cents", name: "cents", widget: "string", required: false, hint: "Usually .00 — leave blank for 'Any Amount'" }
+              - { label: "Big number (optional)", name: "detailNumber", widget: "string", required: false, hint: "Large number shown before the detail, e.g. 1, 5, 10 — leave blank if none" }
+              - { label: "Detail", name: "detail", widget: "string", required: false, hint: "Line next to the price, e.g. unlimited for 14 days · Class · Classes · unlimited per month" }
+              - { label: "Period (optional)", name: "period", widget: "string", required: false, hint: "Small line under the price — usually blank (e.g. 'You choose')" }
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                summary: "{{fields.text}}"
+                hint: "Bullet points shown on the card. Turn on Highlight for the green savings line."
+                fields:
+                  - { label: "Text", name: "text", widget: "string" }
+                  - { label: "Highlight (savings)", name: "highlight", widget: "boolean", default: false, required: false }
+          - name: "reformer-20"
+            label: "Pilates Reformer 20-Pack — Reformer Package"
             widget: "object"
             collapsed: true
             fields:

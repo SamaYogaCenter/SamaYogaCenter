@@ -26,6 +26,32 @@
       { "text": "Pass lost if late cancellation (within 10 hours) or no show", "highlight": false }
     ]
   },
+  "reformer-intro": {
+    "name": "Pilates Reformer Intro",
+    "price": "$30",
+    "cents": ".00",
+    "detailNumber": "1",
+    "detail": "30-min Class",
+    "period": "",
+    "features": [
+      { "text": "One 30-minute Pilates Reformer intro class", "highlight": false },
+      { "text": "In studio", "highlight": false },
+      { "text": "Expires 30 days after purchase", "highlight": false }
+    ]
+  },
+  "reformer-single": {
+    "name": "Pilates Reformer Single Class",
+    "price": "$50",
+    "cents": ".00",
+    "detailNumber": "1",
+    "detail": "Class",
+    "period": "",
+    "features": [
+      { "text": "One Pilates Reformer class", "highlight": false },
+      { "text": "In studio", "highlight": false },
+      { "text": "Expires 30 days after purchase", "highlight": false }
+    ]
+  },
   "membership-12mo": {
     "name": "12 Month Committed",
     "price": "$209",
@@ -116,6 +142,48 @@
       { "text": "In studio + virtual", "highlight": false },
       { "text": "Expires 8 months after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 10 hours) or no show", "highlight": false }
+    ]
+  },
+  "reformer-5": {
+    "name": "Pilates Reformer 5-Pack",
+    "price": "$235",
+    "cents": ".00",
+    "detailNumber": "5",
+    "detail": "Classes",
+    "period": "",
+    "features": [
+      { "text": "Save 6% / Per class price $47.00", "highlight": true },
+      { "text": "Pilates Reformer classes", "highlight": false },
+      { "text": "In studio", "highlight": false },
+      { "text": "Expires 2 months after purchase", "highlight": false }
+    ]
+  },
+  "reformer-10": {
+    "name": "Pilates Reformer 10-Pack",
+    "price": "$450",
+    "cents": ".00",
+    "detailNumber": "10",
+    "detail": "Classes",
+    "period": "",
+    "features": [
+      { "text": "Save 10% / Per class price $45.00", "highlight": true },
+      { "text": "Pilates Reformer classes", "highlight": false },
+      { "text": "In studio", "highlight": false },
+      { "text": "Expires 4 months after purchase", "highlight": false }
+    ]
+  },
+  "reformer-20": {
+    "name": "Pilates Reformer 20-Pack",
+    "price": "$860",
+    "cents": ".00",
+    "detailNumber": "20",
+    "detail": "Classes",
+    "period": "",
+    "features": [
+      { "text": "Save 14% / Per class price $43.00", "highlight": true },
+      { "text": "Pilates Reformer classes", "highlight": false },
+      { "text": "In studio", "highlight": false },
+      { "text": "Expires 6 months after purchase", "highlight": false }
     ]
   },
   "lessons-5": {
