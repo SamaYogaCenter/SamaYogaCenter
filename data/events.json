@@ -340,13 +340,13 @@
       "showOnTrainingPage": false,
       "pricing": [
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezidL?mbo_src=links-shortcuts",
           "label": "Ticket",
           "price": "$65",
           "serviceId": "11002"
         },
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezieM?mbo_src=links-shortcuts",
           "label": "Member",
           "price": "$55",
           "serviceId": "11003"
