@@ -31,24 +31,26 @@
     "price": "$30",
     "cents": ".00",
     "detailNumber": "1",
-    "detail": "30-min Class",
+    "detail": "30-min Session",
     "period": "",
     "features": [
-      { "text": "One 30-minute Pilates Reformer intro class", "highlight": false },
+      { "text": "One 30-minute Pilates Reformer intro session", "highlight": false },
+      { "text": "Small group: only 5 spots per session", "highlight": false },
       { "text": "In studio", "highlight": false },
       { "text": "Expires 30 days after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }
     ]
   },
   "reformer-single": {
-    "name": "Pilates Reformer Single Class",
+    "name": "Pilates Reformer Single Session",
     "price": "$50",
     "cents": ".00",
     "detailNumber": "1",
-    "detail": "Class",
+    "detail": "Session",
     "period": "",
     "features": [
-      { "text": "One Pilates Reformer class", "highlight": false },
+      { "text": "One Pilates Reformer session", "highlight": false },
+      { "text": "Small group: only 5 spots per session", "highlight": false },
       { "text": "In studio", "highlight": false },
       { "text": "Expires 30 days after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }
@@ -151,11 +153,11 @@
     "price": "$235",
     "cents": ".00",
     "detailNumber": "5",
-    "detail": "Classes",
+    "detail": "Sessions",
     "period": "",
     "features": [
-      { "text": "Save 6% / Per class price $47.00", "highlight": true },
-      { "text": "Pilates Reformer classes", "highlight": false },
+      { "text": "Save 6% / Per session price $47.00", "highlight": true },
+      { "text": "Small group: only 5 spots per session", "highlight": false },
       { "text": "In studio", "highlight": false },
       { "text": "Expires 2 months after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }
@@ -166,11 +168,11 @@
     "price": "$450",
     "cents": ".00",
     "detailNumber": "10",
-    "detail": "Classes",
+    "detail": "Sessions",
     "period": "",
     "features": [
-      { "text": "Save 10% / Per class price $45.00", "highlight": true },
-      { "text": "Pilates Reformer classes", "highlight": false },
+      { "text": "Save 10% / Per session price $45.00", "highlight": true },
+      { "text": "Small group: only 5 spots per session", "highlight": false },
       { "text": "In studio", "highlight": false },
       { "text": "Expires 4 months after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }
@@ -181,11 +183,11 @@
     "price": "$860",
     "cents": ".00",
     "detailNumber": "20",
-    "detail": "Classes",
+    "detail": "Sessions",
     "period": "",
     "features": [
-      { "text": "Save 14% / Per class price $43.00", "highlight": true },
-      { "text": "Pilates Reformer classes", "highlight": false },
+      { "text": "Save 14% / Per session price $43.00", "highlight": true },
+      { "text": "Small group: only 5 spots per session", "highlight": false },
       { "text": "In studio", "highlight": false },
       { "text": "Expires 6 months after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }

@@ -445,7 +445,7 @@ collections:
                   - { label: "Text", name: "text", widget: "string" }
                   - { label: "Highlight (savings)", name: "highlight", widget: "boolean", default: false, required: false }
           - name: "reformer-single"
-            label: "Pilates Reformer Single Class — Intro Offer"
+            label: "Pilates Reformer Single Session — Intro Offer"
             widget: "object"
             collapsed: true
             fields:
