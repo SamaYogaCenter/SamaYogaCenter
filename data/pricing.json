@@ -36,7 +36,8 @@
     "features": [
       { "text": "One 30-minute Pilates Reformer intro class", "highlight": false },
       { "text": "In studio", "highlight": false },
-      { "text": "Expires 30 days after purchase", "highlight": false }
+      { "text": "Expires 30 days after purchase", "highlight": false },
+      { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }
     ]
   },
   "reformer-single": {
@@ -49,7 +50,8 @@
     "features": [
       { "text": "One Pilates Reformer class", "highlight": false },
       { "text": "In studio", "highlight": false },
-      { "text": "Expires 30 days after purchase", "highlight": false }
+      { "text": "Expires 30 days after purchase", "highlight": false },
+      { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }
     ]
   },
   "membership-12mo": {
@@ -155,7 +157,8 @@
       { "text": "Save 6% / Per class price $47.00", "highlight": true },
       { "text": "Pilates Reformer classes", "highlight": false },
       { "text": "In studio", "highlight": false },
-      { "text": "Expires 2 months after purchase", "highlight": false }
+      { "text": "Expires 2 months after purchase", "highlight": false },
+      { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }
     ]
   },
   "reformer-10": {
@@ -169,7 +172,8 @@
       { "text": "Save 10% / Per class price $45.00", "highlight": true },
       { "text": "Pilates Reformer classes", "highlight": false },
       { "text": "In studio", "highlight": false },
-      { "text": "Expires 4 months after purchase", "highlight": false }
+      { "text": "Expires 4 months after purchase", "highlight": false },
+      { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }
     ]
   },
   "reformer-20": {
@@ -183,7 +187,8 @@
       { "text": "Save 14% / Per class price $43.00", "highlight": true },
       { "text": "Pilates Reformer classes", "highlight": false },
       { "text": "In studio", "highlight": false },
-      { "text": "Expires 6 months after purchase", "highlight": false }
+      { "text": "Expires 6 months after purchase", "highlight": false },
+      { "text": "Pass lost if late cancellation (within 24 hours) or no show", "highlight": false }
     ]
   },
   "lessons-5": {
