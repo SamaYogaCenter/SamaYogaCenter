@@ -1,14 +1,14 @@
 {
   "new-student": {
-    "name": "New Yoga Student Offer",
+    "name": "Yoga Intro Offer",
     "price": "$99",
     "cents": ".00",
     "detailNumber": "",
     "detail": "unlimited for 14 days",
     "period": "",
     "features": [
+      { "text": "Unlimited yoga + mat Pilates classes", "highlight": true },
       { "text": "Expires 2 weeks after purchase", "highlight": false },
-      { "text": "Unlimited classes", "highlight": false },
       { "text": "In studio + virtual", "highlight": false }
     ]
   },
