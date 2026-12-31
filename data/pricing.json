@@ -20,6 +20,7 @@
     "detail": "Class",
     "period": "",
     "features": [
+      { "text": "One yoga or mat Pilates class", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "Expires 30 days after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 10 hours) or no show", "highlight": false }
@@ -34,7 +35,7 @@
     "period": "",
     "features": [
       { "text": "Save 16% / $40.00 per month", "highlight": true },
-      { "text": "Unlimited Classes", "highlight": false },
+      { "text": "Unlimited yoga + mat Pilates classes", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "One late cancellation (within 10 hours) or no show per month, $25 fee afterwards", "highlight": false },
       { "text": "Autorenews for 12 months", "highlight": false },
@@ -50,7 +51,7 @@
     "period": "",
     "features": [
       { "text": "Save 8% / $20.00 per month", "highlight": true },
-      { "text": "Unlimited classes", "highlight": false },
+      { "text": "Unlimited yoga + mat Pilates classes", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "One late cancellation (within 10 hours) or no show per month, $25 fee afterwards", "highlight": false },
       { "text": "Autorenews for 6 months", "highlight": false },
@@ -65,7 +66,7 @@
     "detail": "unlimited per month",
     "period": "",
     "features": [
-      { "text": "Unlimited classes", "highlight": false },
+      { "text": "Unlimited yoga + mat Pilates classes", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "One late cancellation (within 10 hours) or no show per month, $25 fee afterwards", "highlight": false },
       { "text": "Autorenews monthly, cancel anytime", "highlight": false }
@@ -80,6 +81,7 @@
     "period": "",
     "features": [
       { "text": "Save 5% / Per class price $38.00", "highlight": true },
+      { "text": "Use for yoga + mat Pilates classes", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "Expires 45 days after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 10 hours) or no show", "highlight": false }
@@ -94,6 +96,7 @@
     "period": "",
     "features": [
       { "text": "Save 10% / Per class price $36.00", "highlight": true },
+      { "text": "Use for yoga + mat Pilates classes", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "Expires 90 days after purchase", "highlight": false },
       { "text": "Pass lost if late cancellation (within 10 hours) or no show", "highlight": false }
@@ -108,6 +111,7 @@
     "period": "",
     "features": [
       { "text": "Save 12% / Per class price $35.00", "highlight": true },
+      { "text": "Use for yoga + mat Pilates classes", "highlight": false },
       { "text": "Shareable between two people", "highlight": false },
       { "text": "In studio + virtual", "highlight": false },
       { "text": "Expires 8 months after purchase", "highlight": false },
