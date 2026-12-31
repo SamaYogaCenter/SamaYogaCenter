@@ -13,7 +13,7 @@
     ]
   },
   "drop-in": {
-    "name": "Drop In",
+    "name": "Class Drop In",
     "price": "$40",
     "cents": ".00",
     "detailNumber": "1",
