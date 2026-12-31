@@ -204,13 +204,13 @@
           "label": "Early Bird (by 2/14)",
           "price": "$65",
           "serviceId": "11005",
-          "link": "#"
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezigP?mbo_src=links-shortcuts"
         },
         {
           "label": "Ticket",
           "price": "$75",
           "serviceId": "10945",
-          "link": "#"
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezheN?mbo_src=links-shortcuts"
         }
       ],
       "hidden": false,
