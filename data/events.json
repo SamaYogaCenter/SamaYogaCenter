@@ -204,13 +204,13 @@
           "label": "Early Bird (by 2/14)",
           "price": "$65",
           "serviceId": "11005",
-          "link": "#"
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezigP?mbo_src=links-shortcuts"
         },
         {
           "label": "Ticket",
           "price": "$75",
           "serviceId": "10945",
-          "link": "#"
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezheN?mbo_src=links-shortcuts"
         }
       ],
       "hidden": false,
@@ -271,7 +271,7 @@
       "showOnTrainingPage": false,
       "pricing": [
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdeziZG?mbo_src=links-shortcuts",
           "price": "$65",
           "serviceId": "10998",
           "label": "Ticket"
@@ -292,7 +292,7 @@
       "showOnTrainingPage": false,
       "pricing": [
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdeziaH?mbo_src=links-shortcuts",
           "label": "Ticket",
           "price": "$250",
           "serviceId": "10999"
@@ -313,13 +313,13 @@
       "showOnTrainingPage": false,
       "pricing": [
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezicK?mbo_src=links-shortcuts",
           "label": "Ticket",
           "price": "$65",
           "serviceId": "11001"
         },
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezifN?mbo_src=links-shortcuts",
           "label": "Member",
           "price": "$55",
           "serviceId": "11004"
@@ -340,13 +340,13 @@
       "showOnTrainingPage": false,
       "pricing": [
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezidL?mbo_src=links-shortcuts",
           "label": "Ticket",
           "price": "$65",
           "serviceId": "11002"
         },
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezieM?mbo_src=links-shortcuts",
           "label": "Member",
           "price": "$55",
           "serviceId": "11003"
@@ -370,13 +370,13 @@
           "label": "Ticket",
           "price": "$75",
           "serviceId": "11007",
-          "link": "#"
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdeziiR?mbo_src=links-shortcuts"
         },
         {
           "label": "Member",
           "price": "$65",
           "serviceId": "11008",
-          "link": "#"
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezijS?mbo_src=links-shortcuts"
         }
       ],
       "hidden": false,
@@ -395,13 +395,13 @@
       "showOnTrainingPage": false,
       "pricing": [
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezibJ?mbo_src=links-shortcuts",
           "label": "Ticket",
           "price": "$75",
           "serviceId": "11000"
         },
         {
-          "link": "#",
+          "link": "https://go.mindbodyonline.com/book/app/pricing/bus_112bZE1X3hJTdg28ex/po_112bZE1X3hJTdezihQ?mbo_src=links-shortcuts",
           "label": "Member",
           "price": "$65",
           "serviceId": "11006"
