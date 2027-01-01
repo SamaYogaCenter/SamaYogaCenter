@@ -73,6 +73,7 @@
       "description": "Slow, mindful movement under infrared warmth, made for recovery rather than intensity.",
       "image": "/images/Class%20Descriptions/glow.webp",
       "imageAlt": "Glow class",
+      "imageStyle": "object-position: 0% center",
       "hidden": false
     },
     {
