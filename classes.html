@@ -176,6 +176,14 @@
       margin-bottom: var(--space-md);
     }
 
+    .class-row__heat {
+      display: inline-block;
+      height: 0.95em;
+      width: auto;
+      margin-left: 0.35em;
+      vertical-align: -0.08em;
+    }
+
     .class-row__description {
       font-size: 1rem;
       color: var(--color-text-secondary);
@@ -250,7 +258,7 @@
             '</div>' +
             '<div class="class-row__content">' +
               (cls.eyebrow ? '<p class="class-row__eyebrow">' + cls.eyebrow + '</p>' : '') +
-              '<h3 class="class-row__title">' + cls.title + '</h3>' +
+              '<h3 class="class-row__title">' + cls.title + (cls.heated ? '<img src="/images/Class%20Descriptions/heated-icon.png" alt="Heated class" title="Heated class" class="class-row__heat">' : '') + '</h3>' +
               '<p class="class-row__description">' + cls.description + '</p>' +
             '</div>' +
           '</section>';
