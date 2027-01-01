@@ -14,6 +14,7 @@
       "description": "A balanced, all-levels practice with options for different abilities.",
       "image": "/images/Class%20Descriptions/center.webp",
       "imageAlt": "Center class",
+      "imageStyle": "object-position: 35% center",
       "hidden": false
     },
     {
