@@ -68,6 +68,7 @@
       "image": "/images/Class%20Descriptions/sweat.webp",
       "imageAlt": "Sweat class",
       "imageStyle": "object-position: center 6%",
+      "heated": true,
       "hidden": false
     },
     {
@@ -77,6 +78,7 @@
       "image": "/images/Class%20Descriptions/glow.webp",
       "imageAlt": "Glow class",
       "imageStyle": "object-position: 0% center",
+      "heated": true,
       "hidden": false
     },
     {
