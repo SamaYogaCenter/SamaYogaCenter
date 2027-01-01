@@ -158,6 +158,14 @@
       flex: 1;
     }
 
+    .class-row__eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-primary);
+      margin-bottom: var(--space-xs);
+    }
+
     .class-row__title {
       font-size: 1.5rem;
       font-weight: 600;
@@ -241,6 +249,7 @@
               '<img loading="lazy" src="' + cls.image + '" alt="' + (cls.imageAlt || cls.title) + '" class="class-row__image"' + (cls.imageStyle ? ' style="' + cls.imageStyle + '"' : '') + '>' +
             '</div>' +
             '<div class="class-row__content">' +
+              (cls.eyebrow ? '<p class="class-row__eyebrow">' + cls.eyebrow + '</p>' : '') +
               '<h3 class="class-row__title">' + cls.title + '</h3>' +
               '<p class="class-row__description">' + cls.description + '</p>' +
             '</div>' +

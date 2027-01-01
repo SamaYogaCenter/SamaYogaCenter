@@ -1,32 +1,76 @@
 {
   "classes": [
     {
-      "title": "sama vinyasa",
-      "description": "Our traditional flow with focus and fun. Sun salutations, a little heat, a lot of heart. Tap back into a sense of play with our signature flow.",
-      "image": "/images/Class%20Descriptions/vinyasa.webp",
-      "imageAlt": "Vinyasa",
+      "title": "flow",
+      "eyebrow": "formerly vinyasa",
+      "description": "A breath-linked flow with a steady rhythm that builds strength, stamina and focus.",
+      "image": "/images/Class%20Descriptions/flow.webp",
+      "imageAlt": "Flow class",
       "hidden": false
     },
     {
-      "title": "sama open",
-      "description": "Move, breathe, and open at a mindful pace. This accessible practice blends yoga, breathwork, and meditation, with expert adaptations to support a wide range of experience levels, abilities, and bodies.",
-      "image": "/images/Class%20Descriptions/Open.webp",
-      "imageAlt": "Open",
+      "title": "center",
+      "eyebrow": "formerly open level",
+      "description": "A balanced, all-levels practice with options for different abilities.",
+      "image": "/images/Class%20Descriptions/center.webp",
+      "imageAlt": "Center class",
       "hidden": false
     },
     {
-      "title": "sama sculpt",
-      "description": "Refine and define. Our signature Sama flow with ergonomic light weights to build strength, improve endurance, and tone the entire body. Move, stretch, and sculpt your way to your strongest self - in mind and in body.",
-      "image": "/images/Class%20Descriptions/Sculpt%20copy.webp",
-      "imageAlt": "Sculpt",
-      "hidden": false
-    },
-    {
-      "title": "sama yin flow",
-      "description": "Slow and steady. Breath work, supported poses and sometimes longer holds to restore and stimulate the relaxation response. Much of Yin is done seated or prone.",
+      "title": "unwind",
+      "eyebrow": "formerly yin flow",
+      "description": "Gentle movement, then long floor holds that release deep tissue and quiet the mind. A great first class.",
       "image": "/images/Class%20Descriptions/Yinflow%20copy.webp",
-      "imageAlt": "Yin Flow",
+      "imageAlt": "Unwind class",
       "imageStyle": "object-position: 72% center",
+      "hidden": false
+    },
+    {
+      "title": "sculpt",
+      "eyebrow": "yoga + light weights",
+      "description": "Light weights and high-rep sets to tone and build strength, finished with a stretch.",
+      "image": "/images/Class%20Descriptions/sculpt.webp",
+      "imageAlt": "Sculpt class",
+      "hidden": false
+    },
+    {
+      "title": "pilates mat",
+      "eyebrow": "new",
+      "description": "Deep core work, steady breath and precise movement to build strength and prepare you for the reformer. Included in your yoga class package.",
+      "image": "/images/Class%20Descriptions/pilates-mat.webp",
+      "imageAlt": "Pilates mat class",
+      "hidden": false
+    },
+    {
+      "title": "breathe",
+      "eyebrow": "breathwork",
+      "description": "Guided breathing to energize, calm or regulate, with little or no movement. Come as you are, even in work clothes.",
+      "image": "/images/Class%20Descriptions/breathe.webp",
+      "imageAlt": "Breathe class",
+      "hidden": false
+    },
+    {
+      "title": "restore",
+      "eyebrow": "restorative",
+      "description": "Fully supported poses with bolsters and blankets. A total nervous-system reset.",
+      "image": "/images/Class%20Descriptions/restore.webp",
+      "imageAlt": "Restore class",
+      "hidden": false
+    },
+    {
+      "title": "sweat",
+      "eyebrow": "coming soon · warm / hot",
+      "description": "Flow in a heated room to build strength, stretch deeper and truly sweat.",
+      "image": "/images/Class%20Descriptions/sweat.webp",
+      "imageAlt": "Sweat class",
+      "hidden": false
+    },
+    {
+      "title": "glow",
+      "eyebrow": "coming soon · infrared slow flow",
+      "description": "Slow, mindful movement under infrared warmth, made for recovery rather than intensity.",
+      "image": "/images/Class%20Descriptions/glow.webp",
+      "imageAlt": "Glow class",
       "hidden": false
     },
     {
@@ -35,7 +79,7 @@
       "image": "/images/Class%20Descriptions/SamaCore.webp",
       "imageAlt": "Sama Core",
       "imageStyle": "object-position: center 57%",
-      "hidden": false
+      "hidden": true
     },
     {
       "title": "sama stretch",
@@ -43,7 +87,7 @@
       "image": "/images/Class%20Descriptions/SamaStretch.webp",
       "imageAlt": "Sama Stretch",
       "imageStyle": "object-position: 22% 88%; transform: scale(1.5); transform-origin: left bottom",
-      "hidden": false
+      "hidden": true
     },
     {
       "title": "sama strength",
@@ -51,14 +95,7 @@
       "image": "/images/Class%20Descriptions/SamaStrength.webp",
       "imageAlt": "Sama Strength",
       "imageStyle": "transform: scale(1.15); transform-origin: right bottom",
-      "hidden": false
-    },
-    {
-      "title": "sama restore",
-      "description": "Rest and renew. Supported poses, breathwork, and stillness to deeply calm the nervous system, replenish energy, and invite lasting restoration.",
-      "image": "/images/Class%20Descriptions/SamaRestore.webp",
-      "imageAlt": "Sama Restore",
-      "hidden": false
+      "hidden": true
     }
   ]
 }
