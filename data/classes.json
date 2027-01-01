@@ -6,6 +6,7 @@
       "description": "A breath-linked flow with a steady rhythm that builds strength, stamina and focus.",
       "image": "/images/Class%20Descriptions/flow.webp",
       "imageAlt": "Flow class",
+      "imageStyle": "object-position: center 8%",
       "hidden": false
     },
     {
