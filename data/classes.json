@@ -31,7 +31,8 @@
       "description": "Light weights and high-rep sets to tone and build strength, finished with a stretch.",
       "image": "/images/Class%20Descriptions/sculpt.webp",
       "imageAlt": "Sculpt class",
-      "hidden": false
+      "hidden": false,
+      "imageStyle": "object-position: center 8%"
     },
     {
       "title": "pilates mat",
@@ -39,7 +40,8 @@
       "description": "Deep core work, steady breath and precise movement to build strength and prepare you for the reformer. Included in your yoga class package.",
       "image": "/images/Class%20Descriptions/pilates-mat.webp",
       "imageAlt": "Pilates mat class",
-      "hidden": false
+      "hidden": false,
+      "imageStyle": "object-position: center 12%"
     },
     {
       "title": "breathe",
