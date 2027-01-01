@@ -169,7 +169,8 @@ collections:
             summary: "{{fields.title}}"
             hint: "Drag to reorder. Use 'Hide this class' to remove from the site without deleting."
             fields:
-              - { label: "Class Title", name: "title", widget: "string", hint: "e.g. sama vinyasa  (use lowercase)" }
+              - { label: "Class Title", name: "title", widget: "string", hint: "e.g. flow  (use lowercase)" }
+              - { label: "Small label above title (optional)", name: "eyebrow", widget: "string", required: false, hint: "e.g. formerly vinyasa · new · fridays 10:45 am" }
               - { label: "Description", name: "description", widget: "text", hint: "1–2 sentences shown on the class page." }
               - { label: "Photo", name: "image", widget: "image", hint: "Upload or select the class photo." }
               - { label: "Photo Alt Text", name: "imageAlt", widget: "string", required: false, hint: "Short description of the photo for screen readers (e.g. Vinyasa)." }
