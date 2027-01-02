@@ -67,7 +67,7 @@
       "description": "Flow in a heated room to build strength, stretch deeper and truly sweat.",
       "image": "/images/Class%20Descriptions/sweat.webp",
       "imageAlt": "Sweat class",
-      "imageStyle": "object-position: center 6%",
+      "imageStyle": "object-position: center 80%",
       "heated": true,
       "hidden": false
     },
